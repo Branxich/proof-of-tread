@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-28T15:15:32.401Z",
+  "updatedAt": "2026-11-29T15:17:01.266Z",
   "totals": {
-    "views": 11989115,
-    "likes": 129144,
-    "posts": 37809,
-    "users": 8255
+    "views": 11989801,
+    "likes": 129164,
+    "posts": 37817,
+    "users": 8256
   },
   "users": [
     {
@@ -375,16 +375,16 @@
       "id": "1636143713058533376",
       "name": "DYJ",
       "handle": "davidyjeong",
-      "followers": 6135,
+      "followers": 6145,
       "avatar": "https://pbs.twimg.com/profile_images/2042795267892854784/Hjnfo7wc_normal.jpg",
-      "views": 268009,
-      "likes": 3148,
-      "posts": 262,
-      "mentions": 262,
+      "views": 268366,
+      "likes": 3164,
+      "posts": 263,
+      "mentions": 263,
       "cashtag": 0,
       "keyword": 1,
       "firstPost": "Tue Feb 04 03:58:13 +0000 2025",
-      "lastPost": "Mon Nov 23 16:12:55 +0000 2026",
+      "lastPost": "Sat Nov 28 05:22:54 +0000 2026",
       "topPosts": [
         {
           "text": "since @tread_fi has become a major part of the perp DEX farming meta overnight, here are my thoughts my thoughts on airdrop farming (serious 🧵)",
@@ -6660,16 +6660,16 @@
       "id": "1892944446414528513",
       "name": "Absolut05.hl 🕯",
       "handle": "Absoluto92",
-      "followers": 2762,
+      "followers": 3115,
       "avatar": "https://pbs.twimg.com/profile_images/2007424312232247296/Gj-kx8qT_normal.jpg",
-      "views": 8922,
-      "likes": 134,
-      "posts": 85,
-      "mentions": 85,
+      "views": 8935,
+      "likes": 135,
+      "posts": 86,
+      "mentions": 86,
       "cashtag": 0,
       "keyword": 3,
       "firstPost": "Wed Nov 26 05:59:11 +0000 2025",
-      "lastPost": "Tue Oct 13 10:13:41 +0000 2026",
+      "lastPost": "Sat Nov 28 12:48:21 +0000 2026",
       "topPosts": [
         {
           "text": "Check your @OndoPerps account ➖️ more USDC rewards deposited 🤑\n\n    Everyone that had 1M+ Volume combined in the first 2 weeks of Trading via @tread_fi  \n\n   Share your results if you qualified ⬇️⬇️\n\n5% fee discount: https://t.co/Th5aC55W9x    /   X4WP97 https://t.co/GedI6N2MwY",
@@ -9827,6 +9827,58 @@
       ]
     },
     {
+      "id": "1792592294941720576",
+      "name": "Leo XBT",
+      "handle": "LeoXBT67",
+      "followers": 1498,
+      "avatar": "https://pbs.twimg.com/profile_images/2104871193476206592/q0RxROTW_normal.jpg",
+      "views": 5200,
+      "likes": 58,
+      "posts": 81,
+      "mentions": 81,
+      "cashtag": 6,
+      "keyword": 9,
+      "firstPost": "Sat Apr 04 12:42:24 +0000 2026",
+      "lastPost": "Sat Nov 28 11:32:28 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@tread_fi 👀 $TREAD is near",
+          "id": "2099523591364809083",
+          "url": "https://x.com/LeoXBT67/status/2099523591364809083",
+          "views": 377,
+          "likes": 2
+        },
+        {
+          "text": "@tread_fi @arcus_xyz Wow, gArcus 💚 https://t.co/DRO4M61CKV",
+          "id": "2110749281183547445",
+          "url": "https://x.com/LeoXBT67/status/2110749281183547445",
+          "views": 264,
+          "likes": 0
+        },
+        {
+          "text": "@sportytechworld @tread_fi fcking hell bro\n\nwell deserved, go get yourself a lambo",
+          "id": "2100259504441208987",
+          "url": "https://x.com/LeoXBT67/status/2100259504441208987",
+          "views": 255,
+          "likes": 1
+        },
+        {
+          "text": "@onchainmonk @tread_fi Jesus fcking Christ Monk congrats",
+          "id": "2100237718475432321",
+          "url": "https://x.com/LeoXBT67/status/2100237718475432321",
+          "views": 187,
+          "likes": 1
+        },
+        {
+          "text": "@tread_fi gTread 👀",
+          "id": "2100763408698343599",
+          "url": "https://x.com/LeoXBT67/status/2100763408698343599",
+          "views": 181,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1407410508467212288",
       "name": "SECRETO DEFI",
       "handle": "SecretoDefi",
@@ -9875,58 +9927,6 @@
           "url": "https://x.com/SecretoDefi/status/2098458973959516405",
           "views": 129,
           "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "1792592294941720576",
-      "name": "Leo XBT",
-      "handle": "LeoXBT67",
-      "followers": 1479,
-      "avatar": "https://pbs.twimg.com/profile_images/2104871193476206592/q0RxROTW_normal.jpg",
-      "views": 5153,
-      "likes": 57,
-      "posts": 79,
-      "mentions": 79,
-      "cashtag": 6,
-      "keyword": 8,
-      "firstPost": "Sat Apr 04 12:42:24 +0000 2026",
-      "lastPost": "Mon Nov 23 03:29:49 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@tread_fi 👀 $TREAD is near",
-          "id": "2099523591364809083",
-          "url": "https://x.com/LeoXBT67/status/2099523591364809083",
-          "views": 377,
-          "likes": 2
-        },
-        {
-          "text": "@tread_fi @arcus_xyz Wow, gArcus 💚 https://t.co/DRO4M61CKV",
-          "id": "2110749281183547445",
-          "url": "https://x.com/LeoXBT67/status/2110749281183547445",
-          "views": 264,
-          "likes": 0
-        },
-        {
-          "text": "@sportytechworld @tread_fi fcking hell bro\n\nwell deserved, go get yourself a lambo",
-          "id": "2100259504441208987",
-          "url": "https://x.com/LeoXBT67/status/2100259504441208987",
-          "views": 255,
-          "likes": 1
-        },
-        {
-          "text": "@onchainmonk @tread_fi Jesus fcking Christ Monk congrats",
-          "id": "2100237718475432321",
-          "url": "https://x.com/LeoXBT67/status/2100237718475432321",
-          "views": 187,
-          "likes": 1
-        },
-        {
-          "text": "@tread_fi gTread 👀",
-          "id": "2100763408698343599",
-          "url": "https://x.com/LeoXBT67/status/2100763408698343599",
-          "views": 181,
-          "likes": 0
         }
       ]
     },
@@ -12108,16 +12108,16 @@
       "id": "87109627",
       "name": "SOLGEKING",
       "handle": "So1geking",
-      "followers": 1553,
+      "followers": 1546,
       "avatar": "https://pbs.twimg.com/profile_images/2034500303111012352/xBs6IirJ_normal.jpg",
-      "views": 3500,
+      "views": 3533,
       "likes": 44,
-      "posts": 29,
-      "mentions": 29,
+      "posts": 30,
+      "mentions": 30,
       "cashtag": 0,
       "keyword": 1,
       "firstPost": "Thu Nov 20 00:57:46 +0000 2025",
-      "lastPost": "Wed Nov 18 11:52:57 +0000 2026",
+      "lastPost": "Sat Nov 28 06:44:58 +0000 2026",
       "topPosts": [
         {
           "text": "If you are having trouble getting your agent to find your linked wallets on @tread_fi , head to agents-&gt;settings (left panel), click on desired wallet to whitelist it.\n\nAgents should find your wallet and start trading for you\n\ngTread https://t.co/8Medw63YMj",
@@ -21544,6 +21544,58 @@
       ]
     },
     {
+      "id": "2182642897",
+      "name": "drews",
+      "handle": "drews888",
+      "followers": 16213,
+      "avatar": "https://pbs.twimg.com/profile_images/2090188250212413441/vpOhqX11_normal.jpg",
+      "views": 1580,
+      "likes": 8,
+      "posts": 5,
+      "mentions": 5,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu May 21 19:14:38 +0000 2026",
+      "lastPost": "Sat Nov 28 08:09:39 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@HyperliquidNews @tread_fi 👀",
+          "id": "2059646579230085410",
+          "url": "https://x.com/drews888/status/2059646579230085410",
+          "views": 555,
+          "likes": 4
+        },
+        {
+          "text": "@VictorTopDefiG @tread_fi what's the math on points",
+          "id": "2094098263007965493",
+          "url": "https://x.com/drews888/status/2094098263007965493",
+          "views": 479,
+          "likes": 1
+        },
+        {
+          "text": "@Notshake @tread_fi https://t.co/OedrDuv0BF",
+          "id": "2057540590305517594",
+          "url": "https://x.com/drews888/status/2057540590305517594",
+          "views": 235,
+          "likes": 1
+        },
+        {
+          "text": "@0xasrequired @tread_fi @davidyjeong what the fuck",
+          "id": "2126589322203939237",
+          "url": "https://x.com/drews888/status/2126589322203939237",
+          "views": 192,
+          "likes": 1
+        },
+        {
+          "text": "@VictorTopDefiG @tread_fi Nice",
+          "id": "2094104665306910906",
+          "url": "https://x.com/drews888/status/2094104665306910906",
+          "views": 119,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1604935469019570177",
       "name": "momo",
       "handle": "ferrumdeauratum",
@@ -23673,51 +23725,6 @@
           "url": "https://x.com/ObsedarCailloux/status/1991649597425627624",
           "views": 131,
           "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "2182642897",
-      "name": "drews",
-      "handle": "drews888",
-      "followers": 15280,
-      "avatar": "https://pbs.twimg.com/profile_images/2090188250212413441/vpOhqX11_normal.jpg",
-      "views": 1388,
-      "likes": 7,
-      "posts": 4,
-      "mentions": 4,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Thu May 21 19:14:38 +0000 2026",
-      "lastPost": "Sun Aug 30 16:47:13 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@HyperliquidNews @tread_fi 👀",
-          "id": "2059646579230085410",
-          "url": "https://x.com/drews888/status/2059646579230085410",
-          "views": 555,
-          "likes": 4
-        },
-        {
-          "text": "@VictorTopDefiG @tread_fi what's the math on points",
-          "id": "2094098263007965493",
-          "url": "https://x.com/drews888/status/2094098263007965493",
-          "views": 479,
-          "likes": 1
-        },
-        {
-          "text": "@Notshake @tread_fi https://t.co/OedrDuv0BF",
-          "id": "2057540590305517594",
-          "url": "https://x.com/drews888/status/2057540590305517594",
-          "views": 235,
-          "likes": 1
-        },
-        {
-          "text": "@VictorTopDefiG @tread_fi Nice",
-          "id": "2094104665306910906",
-          "url": "https://x.com/drews888/status/2094104665306910906",
-          "views": 119,
-          "likes": 1
         }
       ]
     },
@@ -27234,6 +27241,58 @@
       ]
     },
     {
+      "id": "1506645281688989700",
+      "name": "MrTimister",
+      "handle": "MrTimister",
+      "followers": 7448,
+      "avatar": "https://pbs.twimg.com/profile_images/2007405529182699521/6JBTLzA6_normal.jpg",
+      "views": 1148,
+      "likes": 24,
+      "posts": 24,
+      "mentions": 24,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Fri Feb 20 14:18:46 +0000 2026",
+      "lastPost": "Sat Nov 28 04:48:06 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@OG_Branxi @Dreamcash @tread_fi banger",
+          "id": "2026328195717308633",
+          "url": "https://x.com/MrTimister/status/2026328195717308633",
+          "views": 152,
+          "likes": 1
+        },
+        {
+          "text": "@tread_fi @Dreamcash DAYUM\n\n5x campaign?!",
+          "id": "2024866969703391680",
+          "url": "https://x.com/MrTimister/status/2024866969703391680",
+          "views": 143,
+          "likes": 1
+        },
+        {
+          "text": "@OG_Branxi @Dreamcash @tread_fi Whats your fave setup for Nado?",
+          "id": "2024856635370348575",
+          "url": "https://x.com/MrTimister/status/2024856635370348575",
+          "views": 115,
+          "likes": 1
+        },
+        {
+          "text": "@onchainmonk @tread_fi Congrats Monk",
+          "id": "2100245068611203497",
+          "url": "https://x.com/MrTimister/status/2100245068611203497",
+          "views": 86,
+          "likes": 1
+        },
+        {
+          "text": "@OG_Branxi @01Exchange @tradehotstuff @DecibelTrade @Dreamcash @cascade_xyz @variational_io @nadoHQ @StandX_Official @ventuals @tread_fi Banger",
+          "id": "2040137322218311792",
+          "url": "https://x.com/MrTimister/status/2040137322218311792",
+          "views": 85,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1542438642584588289",
       "name": "Crypto PK",
       "handle": "Crypt0_PK",
@@ -27634,58 +27693,6 @@
           "id": "2018440715450343438",
           "url": "https://x.com/CryptoTaxSucks/status/2018440715450343438",
           "views": 137,
-          "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "1506645281688989700",
-      "name": "MrTimister",
-      "handle": "MrTimister",
-      "followers": 7341,
-      "avatar": "https://pbs.twimg.com/profile_images/2007405529182699521/6JBTLzA6_normal.jpg",
-      "views": 1130,
-      "likes": 24,
-      "posts": 23,
-      "mentions": 23,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Fri Feb 20 14:18:46 +0000 2026",
-      "lastPost": "Sat Nov 07 10:12:29 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@OG_Branxi @Dreamcash @tread_fi banger",
-          "id": "2026328195717308633",
-          "url": "https://x.com/MrTimister/status/2026328195717308633",
-          "views": 152,
-          "likes": 1
-        },
-        {
-          "text": "@tread_fi @Dreamcash DAYUM\n\n5x campaign?!",
-          "id": "2024866969703391680",
-          "url": "https://x.com/MrTimister/status/2024866969703391680",
-          "views": 143,
-          "likes": 1
-        },
-        {
-          "text": "@OG_Branxi @Dreamcash @tread_fi Whats your fave setup for Nado?",
-          "id": "2024856635370348575",
-          "url": "https://x.com/MrTimister/status/2024856635370348575",
-          "views": 115,
-          "likes": 1
-        },
-        {
-          "text": "@onchainmonk @tread_fi Congrats Monk",
-          "id": "2100245068611203497",
-          "url": "https://x.com/MrTimister/status/2100245068611203497",
-          "views": 86,
-          "likes": 1
-        },
-        {
-          "text": "@OG_Branxi @01Exchange @tradehotstuff @DecibelTrade @Dreamcash @cascade_xyz @variational_io @nadoHQ @StandX_Official @ventuals @tread_fi Banger",
-          "id": "2040137322218311792",
-          "url": "https://x.com/MrTimister/status/2040137322218311792",
-          "views": 85,
           "likes": 1
         }
       ]
@@ -202881,6 +202888,30 @@
           "url": "https://x.com/andreas0x_ga/status/2119688653572276683",
           "views": 26,
           "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1280597343428116482",
+      "name": "Jonah",
+      "handle": "j0xnah",
+      "followers": 7182,
+      "avatar": "https://pbs.twimg.com/profile_images/2019094130811338752/Dj8EMdK7_normal.jpg",
+      "views": 26,
+      "likes": 1,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Sat Nov 28 12:22:08 +0000 2026",
+      "lastPost": "Sat Nov 28 12:22:08 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@0xasrequired @tread_fi @davidyjeong ?",
+          "id": "2126652863476810043",
+          "url": "https://x.com/j0xnah/status/2126652863476810043",
+          "views": 26,
+          "likes": 1
         }
       ]
     },
