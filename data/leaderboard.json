@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-03T06:37:39.770Z",
+  "updatedAt": "2026-12-04T14:30:47.056Z",
   "totals": {
-    "views": 12012474,
-    "likes": 129466,
-    "posts": 37894,
-    "users": 8284
+    "views": 12013732,
+    "likes": 129485,
+    "posts": 37898,
+    "users": 8285
   },
   "users": [
     {
@@ -16809,6 +16809,58 @@
       ]
     },
     {
+      "id": "1821500190312087552",
+      "name": "HL HUB (Community)",
+      "handle": "Hyperliquid_Hub",
+      "followers": 10960,
+      "avatar": "https://pbs.twimg.com/profile_images/2099829101318254592/iuJsfnAP_normal.jpg",
+      "views": 2264,
+      "likes": 26,
+      "posts": 7,
+      "mentions": 7,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Tue Jan 06 14:42:23 +0000 2026",
+      "lastPost": "Thu Dec 03 03:43:55 +0000 2026",
+      "topPosts": [
+        {
+          "text": "🔥 NEW: @tread_fi CEO @davidyjeong invites token projects and perp DEXs to bootstrap their own designated market makers (DMMs) focused on order book liquidity.\n\nTread's Token MM Bot is already running on the TREAD-USDC pair, managing quote depth and bid/ask levels.\n\nThe service is free for projects using their own capital.",
+          "id": "2128310301401756056",
+          "url": "https://x.com/Hyperliquid_Hub/status/2128310301401756056",
+          "views": 654,
+          "likes": 11
+        },
+        {
+          "text": "🔥 NEW: @tread_fi integrates @ArcherExchange_, enabling traders to access Archer’s order book through Tread’s trading infrastructure.\n\nThe integration supports automated market-making and spot trading strategies on @solana, with the goal of onboarding 1,000 traders and market makers.",
+          "id": "2128334388433920193",
+          "url": "https://x.com/Hyperliquid_Hub/status/2128334388433920193",
+          "views": 521,
+          "likes": 7
+        },
+        {
+          "text": "NEW: @tread_fi is adding Request for Quote (RFQ) execution to its trading platform, starting with @silhouette_ex on @HyperliquidX.\n\nTread's VWAP/TWAP algorithms will automatically route block trades through RFQ when quotes offer better execution than the order book.\n\nManual RFQ trading will also be supported, with additional RFQ providers planned.",
+          "id": "2122699764114313269",
+          "url": "https://x.com/Hyperliquid_Hub/status/2122699764114313269",
+          "views": 418,
+          "likes": 2
+        },
+        {
+          "text": "@HyperliquidNews @tread_fi Hyperliquid",
+          "id": "2059646566252888234",
+          "url": "https://x.com/Hyperliquid_Hub/status/2059646566252888234",
+          "views": 308,
+          "likes": 2
+        },
+        {
+          "text": "@tread_fi HIP-4 loading... 👀",
+          "id": "2051928396163318245",
+          "url": "https://x.com/Hyperliquid_Hub/status/2051928396163318245",
+          "views": 148,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "398402021",
       "name": "damage",
       "handle": "DorianMorales",
@@ -26023,6 +26075,58 @@
       ]
     },
     {
+      "id": "1821322404896878594",
+      "name": "BAYN 🖋️",
+      "handle": "baynPSD",
+      "followers": 2986,
+      "avatar": "https://pbs.twimg.com/profile_images/1895270977077997568/_eRIdeM8_normal.jpg",
+      "views": 1250,
+      "likes": 17,
+      "posts": 18,
+      "mentions": 18,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Sun Feb 22 20:48:19 +0000 2026",
+      "lastPost": "Thu Dec 03 15:26:55 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@chameleon_jeff @mlmabc @KORypto_JUN @HyperliquidX @Markets_xyz @tread_fi @DexariApp @Kinetiq_xyz @xulian_hl @Sterling_hl If jeff won't airdrop, I will\n\n(btw plushies are made by @ellie_nfts 🤍)",
+          "id": "2127565625035747629",
+          "url": "https://x.com/baynPSD/status/2127565625035747629",
+          "views": 188,
+          "likes": 3
+        },
+        {
+          "text": "@Cryptchamo @HyperliquidX @tread_fi @markets_xyz @pear_protocol @Dexari @grok can you add the face of Jeff Yann the creator of hyperliquid while I'm eating? thanks https://t.co/8cqAErPyFy",
+          "id": "2025678665300779251",
+          "url": "https://x.com/baynPSD/status/2025678665300779251",
+          "views": 135,
+          "likes": 2
+        },
+        {
+          "text": "@shu_bit_ @chameleon_jeff @mlmabc @KORypto_JUN @HyperliquidX @Markets_xyz @tread_fi @DexariApp @Kinetiq_xyz @xulian_hl @Sterling_hl Yeah, thanks @LetMeDo for letting me do this ahah\n\nPaper money going brrrrrr https://t.co/diprd0folE",
+          "id": "2127563583605121356",
+          "url": "https://x.com/baynPSD/status/2127563583605121356",
+          "views": 112,
+          "likes": 1
+        },
+        {
+          "text": "@danyafobead @chameleon_jeff @mlmabc @KORypto_JUN @HyperliquidX @Markets_xyz @tread_fi @DexariApp @Kinetiq_xyz @xulian_hl @Sterling_hl Lfgggg https://t.co/BowyaGvNBA",
+          "id": "2127711977749241966",
+          "url": "https://x.com/baynPSD/status/2127711977749241966",
+          "views": 88,
+          "likes": 1
+        },
+        {
+          "text": "@L0g1caI @chameleon_jeff @mlmabc @KORypto_JUN @HyperliquidX @Markets_xyz @tread_fi @DexariApp @Kinetiq_xyz @xulian_hl @Sterling_hl Neeeeeeeed it",
+          "id": "2127583581048373372",
+          "url": "https://x.com/baynPSD/status/2127583581048373372",
+          "views": 82,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "2016831090711822336",
       "name": "Ownership",
       "handle": "ownershipfm",
@@ -26565,58 +26669,6 @@
           "url": "https://x.com/BittexXBT/status/2035857599539651033",
           "views": 115,
           "likes": 4
-        }
-      ]
-    },
-    {
-      "id": "1821322404896878594",
-      "name": "BAYN 🖋️",
-      "handle": "baynPSD",
-      "followers": 2990,
-      "avatar": "https://pbs.twimg.com/profile_images/1895270977077997568/_eRIdeM8_normal.jpg",
-      "views": 1206,
-      "likes": 17,
-      "posts": 17,
-      "mentions": 17,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Sun Feb 22 20:48:19 +0000 2026",
-      "lastPost": "Tue Dec 01 10:30:41 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@chameleon_jeff @mlmabc @KORypto_JUN @HyperliquidX @Markets_xyz @tread_fi @DexariApp @Kinetiq_xyz @xulian_hl @Sterling_hl If jeff won't airdrop, I will\n\n(btw plushies are made by @ellie_nfts 🤍)",
-          "id": "2127565625035747629",
-          "url": "https://x.com/baynPSD/status/2127565625035747629",
-          "views": 188,
-          "likes": 3
-        },
-        {
-          "text": "@Cryptchamo @HyperliquidX @tread_fi @markets_xyz @pear_protocol @Dexari @grok can you add the face of Jeff Yann the creator of hyperliquid while I'm eating? thanks https://t.co/8cqAErPyFy",
-          "id": "2025678665300779251",
-          "url": "https://x.com/baynPSD/status/2025678665300779251",
-          "views": 135,
-          "likes": 2
-        },
-        {
-          "text": "@shu_bit_ @chameleon_jeff @mlmabc @KORypto_JUN @HyperliquidX @Markets_xyz @tread_fi @DexariApp @Kinetiq_xyz @xulian_hl @Sterling_hl Yeah, thanks @LetMeDo for letting me do this ahah\n\nPaper money going brrrrrr https://t.co/diprd0folE",
-          "id": "2127563583605121356",
-          "url": "https://x.com/baynPSD/status/2127563583605121356",
-          "views": 112,
-          "likes": 1
-        },
-        {
-          "text": "@danyafobead @chameleon_jeff @mlmabc @KORypto_JUN @HyperliquidX @Markets_xyz @tread_fi @DexariApp @Kinetiq_xyz @xulian_hl @Sterling_hl Lfgggg https://t.co/BowyaGvNBA",
-          "id": "2127711977749241966",
-          "url": "https://x.com/baynPSD/status/2127711977749241966",
-          "views": 88,
-          "likes": 1
-        },
-        {
-          "text": "@L0g1caI @chameleon_jeff @mlmabc @KORypto_JUN @HyperliquidX @Markets_xyz @tread_fi @DexariApp @Kinetiq_xyz @xulian_hl @Sterling_hl Neeeeeeeed it",
-          "id": "2127583581048373372",
-          "url": "https://x.com/baynPSD/status/2127583581048373372",
-          "views": 82,
-          "likes": 1
         }
       ]
     },
@@ -28656,58 +28708,6 @@
           "url": "https://x.com/Jovy_246/status/1998752958201348496",
           "views": 97,
           "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1821500190312087552",
-      "name": "HL HUB (Community)",
-      "handle": "Hyperliquid_Hub",
-      "followers": 10975,
-      "avatar": "https://pbs.twimg.com/profile_images/2099829101318254592/iuJsfnAP_normal.jpg",
-      "views": 1089,
-      "likes": 8,
-      "posts": 5,
-      "mentions": 5,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Tue Jan 06 14:42:23 +0000 2026",
-      "lastPost": "Tue Nov 17 14:33:56 +0000 2026",
-      "topPosts": [
-        {
-          "text": "NEW: @tread_fi is adding Request for Quote (RFQ) execution to its trading platform, starting with @silhouette_ex on @HyperliquidX.\n\nTread's VWAP/TWAP algorithms will automatically route block trades through RFQ when quotes offer better execution than the order book.\n\nManual RFQ trading will also be supported, with additional RFQ providers planned.",
-          "id": "2122699764114313269",
-          "url": "https://x.com/Hyperliquid_Hub/status/2122699764114313269",
-          "views": 418,
-          "likes": 2
-        },
-        {
-          "text": "@HyperliquidNews @tread_fi Hyperliquid",
-          "id": "2059646566252888234",
-          "url": "https://x.com/Hyperliquid_Hub/status/2059646566252888234",
-          "views": 308,
-          "likes": 2
-        },
-        {
-          "text": "@tread_fi HIP-4 loading... 👀",
-          "id": "2051928396163318245",
-          "url": "https://x.com/Hyperliquid_Hub/status/2051928396163318245",
-          "views": 148,
-          "likes": 1
-        },
-        {
-          "text": "@tread_fi @HyperliquidX Buidl",
-          "id": "2023262628702036124",
-          "url": "https://x.com/Hyperliquid_Hub/status/2023262628702036124",
-          "views": 111,
-          "likes": 1
-        },
-        {
-          "text": "@im_insulting @tread_fi gm",
-          "id": "2008549715206631590",
-          "url": "https://x.com/Hyperliquid_Hub/status/2008549715206631590",
-          "views": 104,
-          "likes": 2
         }
       ]
     },
@@ -182086,6 +182086,30 @@
           "text": "@Ralph2sol @OndoPerps @tread_fi How much fees u lost ?",
           "id": "2125148093213446506",
           "url": "https://x.com/Mabuuchiiiii/status/2125148093213446506",
+          "views": 39,
+          "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "1508022250649550864",
+      "name": "Superteam India",
+      "handle": "SuperteamIN",
+      "followers": 24203,
+      "avatar": "https://pbs.twimg.com/profile_images/2090359059686002688/IPshdO77_normal.png",
+      "views": 39,
+      "likes": 1,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu Dec 03 07:51:09 +0000 2026",
+      "lastPost": "Thu Dec 03 07:51:09 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@ArcherExchange_ @solana @tread_fi baaaanger",
+          "id": "2128396606974419197",
+          "url": "https://x.com/SuperteamIN/status/2128396606974419197",
           "views": 39,
           "likes": 1
         }
