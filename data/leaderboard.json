@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04T14:30:47.056Z",
+  "updatedAt": "2026-12-05T15:22:15.195Z",
   "totals": {
-    "views": 12013732,
-    "likes": 129485,
-    "posts": 37898,
-    "users": 8285
+    "views": 12015383,
+    "likes": 129519,
+    "posts": 37907,
+    "users": 8287
   },
   "users": [
     {
@@ -1900,16 +1900,16 @@
       "id": "1310653972378656770",
       "name": "Ajay",
       "handle": "Ajay07157091",
-      "followers": 606,
+      "followers": 682,
       "avatar": "https://pbs.twimg.com/profile_images/2024294547036200960/KH1GF8-X_normal.jpg",
-      "views": 41786,
-      "likes": 778,
-      "posts": 173,
-      "mentions": 173,
+      "views": 42494,
+      "likes": 804,
+      "posts": 174,
+      "mentions": 174,
       "cashtag": 1,
       "keyword": 4,
       "firstPost": "Wed Nov 19 03:37:43 +0000 2025",
-      "lastPost": "Tue Nov 03 06:12:43 +0000 2026",
+      "lastPost": "Fri Dec 04 08:53:35 +0000 2026",
       "topPosts": [
         {
           "text": "😑 spend 7k to farm 94k points \n\nFrom now will only focus on @variational_io @Ondo @arcus_xyz @tread_fi",
@@ -6927,6 +6927,58 @@
       ]
     },
     {
+      "id": "1736461030610333696",
+      "name": "Berastotle",
+      "handle": "berastotle",
+      "followers": 6218,
+      "avatar": "https://pbs.twimg.com/profile_images/1848727371156688896/SJ6-aRJF_normal.jpg",
+      "views": 8531,
+      "likes": 64,
+      "posts": 9,
+      "mentions": 9,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Fri Nov 14 05:27:15 +0000 2025",
+      "lastPost": "Fri Dec 04 17:41:29 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Kodiak Perps is now live on @tread_fi!\n\nWe first started using Tread 2 years ago as a institutional grade platform for trading on centralized exchanges.  @davidyjeong since expanded the product suite to be the #1 market making tool on perp dex.\n\nYou can use Tread to do advanced orders such as TWAP, VWAP, basis/portfolio trades, etc.  However, what really stands is the market making bot - in our test transactions, it used just $100 of margin to do $200k of volume in 2 hours and even made $20 in profits (see image)! \n\nKodiak's next trading competition and Tread points boosts will be announced in the coming days! To get started: sign up for Kodiak Perps on https://t.co/SbzYbRrfnq and then connect your account on Tread: https://t.co/hpF7doayrH.",
+          "id": "2019813343582900431",
+          "url": "https://x.com/berastotle/status/2019813343582900431",
+          "views": 5314,
+          "likes": 40
+        },
+        {
+          "text": "What’s imminent next for Kodiak Perps:\n1) Funded accounts with @foxifytrade \n2) Automated trading strategies with @tread_fi (top builder on HIP-3)\n3) Continuous UX improvements\n\nAll while earning an absolute ton of cash rewards + points: https://t.co/pynY2lY3rV",
+          "id": "1989203454015992153",
+          "url": "https://x.com/berastotle/status/1989203454015992153",
+          "views": 2080,
+          "likes": 17
+        },
+        {
+          "text": "Automated trading strategies with @tread_fi let you create your own market making and delta neutral bots! https://t.co/BHqIYPODGY",
+          "id": "1989203469115474389",
+          "url": "https://x.com/berastotle/status/1989203469115474389",
+          "views": 281,
+          "likes": 5
+        },
+        {
+          "text": "@davidyjeong I put the disposition coefficient in @tread_fi and I got 5.27 sharpe",
+          "id": "2043193948794167617",
+          "url": "https://x.com/berastotle/status/2043193948794167617",
+          "views": 231,
+          "likes": 0
+        },
+        {
+          "text": "@davidyjeong @tread_fi Fire",
+          "id": "2128179606822039745",
+          "url": "https://x.com/berastotle/status/2128179606822039745",
+          "views": 201,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1650495814416969734",
       "name": "0xRiim",
       "handle": "0xRiim",
@@ -6999,58 +7051,6 @@
           "url": "https://x.com/WhiteWhaleLabs/status/1992099044374855924",
           "views": 8463,
           "likes": 57
-        }
-      ]
-    },
-    {
-      "id": "1736461030610333696",
-      "name": "Berastotle",
-      "handle": "berastotle",
-      "followers": 6218,
-      "avatar": "https://pbs.twimg.com/profile_images/1848727371156688896/SJ6-aRJF_normal.jpg",
-      "views": 8452,
-      "likes": 63,
-      "posts": 8,
-      "mentions": 8,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Fri Nov 14 05:27:15 +0000 2025",
-      "lastPost": "Wed Dec 02 17:28:52 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Kodiak Perps is now live on @tread_fi!\n\nWe first started using Tread 2 years ago as a institutional grade platform for trading on centralized exchanges.  @davidyjeong since expanded the product suite to be the #1 market making tool on perp dex.\n\nYou can use Tread to do advanced orders such as TWAP, VWAP, basis/portfolio trades, etc.  However, what really stands is the market making bot - in our test transactions, it used just $100 of margin to do $200k of volume in 2 hours and even made $20 in profits (see image)! \n\nKodiak's next trading competition and Tread points boosts will be announced in the coming days! To get started: sign up for Kodiak Perps on https://t.co/SbzYbRrfnq and then connect your account on Tread: https://t.co/hpF7doayrH.",
-          "id": "2019813343582900431",
-          "url": "https://x.com/berastotle/status/2019813343582900431",
-          "views": 5314,
-          "likes": 40
-        },
-        {
-          "text": "What’s imminent next for Kodiak Perps:\n1) Funded accounts with @foxifytrade \n2) Automated trading strategies with @tread_fi (top builder on HIP-3)\n3) Continuous UX improvements\n\nAll while earning an absolute ton of cash rewards + points: https://t.co/pynY2lY3rV",
-          "id": "1989203454015992153",
-          "url": "https://x.com/berastotle/status/1989203454015992153",
-          "views": 2080,
-          "likes": 17
-        },
-        {
-          "text": "Automated trading strategies with @tread_fi let you create your own market making and delta neutral bots! https://t.co/BHqIYPODGY",
-          "id": "1989203469115474389",
-          "url": "https://x.com/berastotle/status/1989203469115474389",
-          "views": 281,
-          "likes": 5
-        },
-        {
-          "text": "@davidyjeong I put the disposition coefficient in @tread_fi and I got 5.27 sharpe",
-          "id": "2043193948794167617",
-          "url": "https://x.com/berastotle/status/2043193948794167617",
-          "views": 231,
-          "likes": 0
-        },
-        {
-          "text": "@davidyjeong @tread_fi Fire",
-          "id": "2128179606822039745",
-          "url": "https://x.com/berastotle/status/2128179606822039745",
-          "views": 201,
-          "likes": 0
         }
       ]
     },
@@ -19005,6 +19005,58 @@
       ]
     },
     {
+      "id": "1851165576707600384",
+      "name": "Silhouette",
+      "handle": "silhouette_ex",
+      "followers": 8084,
+      "avatar": "https://pbs.twimg.com/profile_images/2094331263167393792/Iwcx1Ocj_normal.png",
+      "views": 1938,
+      "likes": 24,
+      "posts": 5,
+      "mentions": 5,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Tue Nov 17 08:13:47 +0000 2026",
+      "lastPost": "Fri Dec 04 21:02:32 +0000 2026",
+      "topPosts": [
+        {
+          "text": "RFQ perps are now live in @tread_fi.\n\nRequest a quote on your full size, accept one agreed price, and the trade settles on Hyperliquid at that price or better, never worse, before fees.\n\nSize finds size. 🖤 https://t.co/iZiDucZQOZ",
+          "id": "2127998216608047276",
+          "url": "https://x.com/silhouette_ex/status/2127998216608047276",
+          "views": 778,
+          "likes": 10
+        },
+        {
+          "text": "New this week: Silhouette is live on @tread_fi \n\nMore ways to access competitive liquidity on Hyperliquid, directly from the trading tools you already use.",
+          "id": "2128958155048788180",
+          "url": "https://x.com/silhouette_ex/status/2128958155048788180",
+          "views": 491,
+          "likes": 4
+        },
+        {
+          "text": "@tread_fi @HyperliquidX 👀🖤",
+          "id": "2122604096373014609",
+          "url": "https://x.com/silhouette_ex/status/2122604096373014609",
+          "views": 461,
+          "likes": 8
+        },
+        {
+          "text": "@tread_fi I think we all know what the agent is going to say pretty soon. \n\nSilhouette RFQ 😉",
+          "id": "2124763437888881017",
+          "url": "https://x.com/silhouette_ex/status/2124763437888881017",
+          "views": 127,
+          "likes": 1
+        },
+        {
+          "text": "@tread_fi @HyperliquidX gTread",
+          "id": "2127998855140741532",
+          "url": "https://x.com/silhouette_ex/status/2127998855140741532",
+          "views": 81,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1084114294789341185",
       "name": "GOOPY",
       "handle": "__GOOPY__",
@@ -23181,51 +23233,6 @@
           "url": "https://x.com/hyperfoiler/status/1989773051672805643",
           "views": 57,
           "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1851165576707600384",
-      "name": "Silhouette",
-      "handle": "silhouette_ex",
-      "followers": 8086,
-      "avatar": "https://pbs.twimg.com/profile_images/2094331263167393792/Iwcx1Ocj_normal.png",
-      "views": 1447,
-      "likes": 20,
-      "posts": 4,
-      "mentions": 4,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Tue Nov 17 08:13:47 +0000 2026",
-      "lastPost": "Wed Dec 02 05:30:38 +0000 2026",
-      "topPosts": [
-        {
-          "text": "RFQ perps are now live in @tread_fi.\n\nRequest a quote on your full size, accept one agreed price, and the trade settles on Hyperliquid at that price or better, never worse, before fees.\n\nSize finds size. 🖤 https://t.co/iZiDucZQOZ",
-          "id": "2127998216608047276",
-          "url": "https://x.com/silhouette_ex/status/2127998216608047276",
-          "views": 778,
-          "likes": 10
-        },
-        {
-          "text": "@tread_fi @HyperliquidX 👀🖤",
-          "id": "2122604096373014609",
-          "url": "https://x.com/silhouette_ex/status/2122604096373014609",
-          "views": 461,
-          "likes": 8
-        },
-        {
-          "text": "@tread_fi I think we all know what the agent is going to say pretty soon. \n\nSilhouette RFQ 😉",
-          "id": "2124763437888881017",
-          "url": "https://x.com/silhouette_ex/status/2124763437888881017",
-          "views": 127,
-          "likes": 1
-        },
-        {
-          "text": "@tread_fi @HyperliquidX gTread",
-          "id": "2127998855140741532",
-          "url": "https://x.com/silhouette_ex/status/2127998855140741532",
-          "views": 81,
-          "likes": 1
         }
       ]
     },
@@ -43612,6 +43619,58 @@
       ]
     },
     {
+      "id": "1482944742887460866",
+      "name": "Void.hl",
+      "handle": "voidHL",
+      "followers": 3395,
+      "avatar": "https://pbs.twimg.com/profile_images/2102674887739416576/OKIPeSIz_normal.jpg",
+      "views": 604,
+      "likes": 5,
+      "posts": 5,
+      "mentions": 5,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Fri Jan 09 18:10:04 +0000 2026",
+      "lastPost": "Fri Dec 04 19:01:38 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@x256xx @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz i agree with this list but why isn’t prjx higher",
+          "id": "2009689140963786892",
+          "url": "https://x.com/voidHL/status/2009689140963786892",
+          "views": 208,
+          "likes": 2
+        },
+        {
+          "text": "@Outcomexyz @tread_fi @LiquidictionHL @sharexyz @nansen_ai @InsilicoTrading @dexlytrade @quotemarkets @minara @StratiumX @getFlipX hyperliquid",
+          "id": "2101437175858331900",
+          "url": "https://x.com/voidHL/status/2101437175858331900",
+          "views": 153,
+          "likes": 2
+        },
+        {
+          "text": "everyone on the chart\n\nused + aura\n@HyperliquidX @fomo @hypurrdash @phantom @Pumpfun @InsilicoTrading @Rabby_io @liquidtrading @AxiomExchange @tread_fi @metascalp\n\nused + cringe\n@TrustWallet @MetaMask @invoxyz @BitgetWallet @CoinDCX @OneKeyHQ @CoinbaseWallet\n\naura + ghost town\n@BasedOneX @pvp_dot_trade @infinex @nansen_ai @rainbowdotme\n\ncringe + ghost town\n@blockchain @legendtrade @massdotmoney @Dreamcash @DexariApp",
+          "id": "2128927726002110884",
+          "url": "https://x.com/voidHL/status/2128927726002110884",
+          "views": 109,
+          "likes": 0
+        },
+        {
+          "text": "@x256xx @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz yes the swaps are good also \n\ni feel the airdrop would be a good one",
+          "id": "2009689983276167608",
+          "url": "https://x.com/voidHL/status/2009689983276167608",
+          "views": 79,
+          "likes": 0
+        },
+        {
+          "text": "@x256xx @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz 💀",
+          "id": "2009689576579969376",
+          "url": "https://x.com/voidHL/status/2009689576579969376",
+          "views": 55,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "3431070071",
       "name": "Mr.HP Trader",
       "handle": "TradingAlgoMan",
@@ -48868,51 +48927,6 @@
           "url": "https://x.com/furyrdx712/status/2094101809464017218",
           "views": 495,
           "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1482944742887460866",
-      "name": "Void.hl",
-      "handle": "voidHL",
-      "followers": 2835,
-      "avatar": "https://pbs.twimg.com/profile_images/2090386530053324800/R__RCrzc_normal.jpg",
-      "views": 495,
-      "likes": 5,
-      "posts": 4,
-      "mentions": 4,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Fri Jan 09 18:10:04 +0000 2026",
-      "lastPost": "Sat Sep 19 22:24:00 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@x256xx @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz i agree with this list but why isn’t prjx higher",
-          "id": "2009689140963786892",
-          "url": "https://x.com/voidHL/status/2009689140963786892",
-          "views": 208,
-          "likes": 2
-        },
-        {
-          "text": "@Outcomexyz @tread_fi @LiquidictionHL @sharexyz @nansen_ai @InsilicoTrading @dexlytrade @quotemarkets @minara @StratiumX @getFlipX hyperliquid",
-          "id": "2101437175858331900",
-          "url": "https://x.com/voidHL/status/2101437175858331900",
-          "views": 153,
-          "likes": 2
-        },
-        {
-          "text": "@x256xx @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz yes the swaps are good also \n\ni feel the airdrop would be a good one",
-          "id": "2009689983276167608",
-          "url": "https://x.com/voidHL/status/2009689983276167608",
-          "views": 79,
-          "likes": 0
-        },
-        {
-          "text": "@x256xx @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz 💀",
-          "id": "2009689576579969376",
-          "url": "https://x.com/voidHL/status/2009689576579969376",
-          "views": 55,
-          "likes": 1
         }
       ]
     },
@@ -85054,6 +85068,30 @@
           "text": "@givenoxbt @tread_fi $TREAD is one of the best airdrops in recent times.",
           "id": "2104164019443581028",
           "url": "https://x.com/Tola_niii/status/2104164019443581028",
+          "views": 210,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1650878817894821889",
+      "name": "Celestial",
+      "handle": "Celstialcrypto1",
+      "followers": 515,
+      "avatar": "https://pbs.twimg.com/profile_images/1883584864961581056/fS86bVqM_normal.jpg",
+      "views": 210,
+      "likes": 0,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Fri Dec 04 15:22:58 +0000 2026",
+      "lastPost": "Fri Dec 04 15:22:58 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@ThinkingUSD @get_truenorth and/or @tread_fi",
+          "id": "2128872700097781773",
+          "url": "https://x.com/Celstialcrypto1/status/2128872700097781773",
           "views": 210,
           "likes": 0
         }
@@ -146228,6 +146266,51 @@
       ]
     },
     {
+      "id": "1423199047662321665",
+      "name": "Leonardo 🥑",
+      "handle": "Leonardo_Web3",
+      "followers": 2696,
+      "avatar": "https://pbs.twimg.com/profile_images/2129099863438823424/XLjiBxkl_normal.png",
+      "views": 71,
+      "likes": 4,
+      "posts": 4,
+      "mentions": 4,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu Nov 20 14:05:02 +0000 2025",
+      "lastPost": "Fri Dec 04 15:35:24 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@xbtRen hey Ren, is it a good idea to use @tread_fi for HIP volume bot?\n\nI really like their UI and want to hit that 100k mark at least",
+          "id": "2128673895691780587",
+          "url": "https://x.com/Leonardo_Web3/status/2128673895691780587",
+          "views": 22,
+          "likes": 1
+        },
+        {
+          "text": "@0xasrequired @tread_fi can u explain more about it? Can I automate my farms by MMING?",
+          "id": "1991508084674695202",
+          "url": "https://x.com/Leonardo_Web3/status/1991508084674695202",
+          "views": 21,
+          "likes": 1
+        },
+        {
+          "text": "@0xasrequired @tread_fi still have code left?",
+          "id": "1991554144805810414",
+          "url": "https://x.com/Leonardo_Web3/status/1991554144805810414",
+          "views": 18,
+          "likes": 1
+        },
+        {
+          "text": "@xbtRen @tread_fi I'm giving my last chance to HIP4 in crypto, this is our last hope, do you still have hope?",
+          "id": "2128875827551215778",
+          "url": "https://x.com/Leonardo_Web3/status/2128875827551215778",
+          "views": 10,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "22327772",
       "name": "kingtan",
       "handle": "kingtan",
@@ -181419,37 +181502,6 @@
       ]
     },
     {
-      "id": "1423199047662321665",
-      "name": "Leonardo (PM maxi)🥑",
-      "handle": "Leonardo_Web3",
-      "followers": 2798,
-      "avatar": "https://pbs.twimg.com/profile_images/1971205598151618560/nESLqYTl_normal.png",
-      "views": 39,
-      "likes": 2,
-      "posts": 2,
-      "mentions": 2,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Thu Nov 20 14:05:02 +0000 2025",
-      "lastPost": "Thu Nov 20 17:08:04 +0000 2025",
-      "topPosts": [
-        {
-          "text": "@0xasrequired @tread_fi can u explain more about it? Can I automate my farms by MMING?",
-          "id": "1991508084674695202",
-          "url": "https://x.com/Leonardo_Web3/status/1991508084674695202",
-          "views": 21,
-          "likes": 1
-        },
-        {
-          "text": "@0xasrequired @tread_fi still have code left?",
-          "id": "1991554144805810414",
-          "url": "https://x.com/Leonardo_Web3/status/1991554144805810414",
-          "views": 18,
-          "likes": 1
-        }
-      ]
-    },
-    {
       "id": "1522574146009542657",
       "name": "Hana",
       "handle": "HanaPersona_",
@@ -211105,6 +211157,37 @@
           "id": "2128161100248076457",
           "url": "https://x.com/_cryptophil_/status/2128161100248076457",
           "views": 22,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1958928223112175626",
+      "name": "Ren",
+      "handle": "xbtRen",
+      "followers": 85,
+      "avatar": "https://pbs.twimg.com/profile_images/2085174652209344513/SviwGFVJ_normal.jpg",
+      "views": 22,
+      "likes": 1,
+      "posts": 2,
+      "mentions": 2,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Fri Dec 04 15:15:36 +0000 2026",
+      "lastPost": "Fri Dec 04 15:54:59 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@Leonardo_Web3 @tread_fi honestly I'm not sure. it depends on what odds you think S3 has of actually happening, how long until it happens and how much of it will go to HIP-4 users. if you just want to hit 100k I think it should be fine, I doubt it will cost you more than $40 or so",
+          "id": "2128870844982067611",
+          "url": "https://x.com/xbtRen/status/2128870844982067611",
+          "views": 13,
+          "likes": 1
+        },
+        {
+          "text": "@Leonardo_Web3 @tread_fi S3 probably happens, but God knows when. Polymarket might genuinely still happen, but id guess 2028 (if at all), and at that point we will have been diluted beyond recognition anyway. So im low on hope, to put it lightly",
+          "id": "2128880753966784956",
+          "url": "https://x.com/xbtRen/status/2128880753966784956",
+          "views": 9,
           "likes": 0
         }
       ]
