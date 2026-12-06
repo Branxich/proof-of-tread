@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-05T15:22:15.195Z",
+  "updatedAt": "2026-12-06T15:25:14.827Z",
   "totals": {
-    "views": 12015383,
-    "likes": 129519,
-    "posts": 37907,
-    "users": 8287
+    "views": 12015391,
+    "likes": 129520,
+    "posts": 37909,
+    "users": 8288
   },
   "users": [
     {
@@ -211193,6 +211193,37 @@
       ]
     },
     {
+      "id": "1714035509205315585",
+      "name": "corazonrojiblanco",
+      "handle": "corazonroj1903",
+      "followers": 2757,
+      "avatar": "https://pbs.twimg.com/profile_images/1742900432760950784/5VGBrUCK_normal.jpg",
+      "views": 22,
+      "likes": 2,
+      "posts": 2,
+      "mentions": 2,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Wed Dec 02 05:34:17 +0000 2026",
+      "lastPost": "Sat Dec 05 03:33:45 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@silhouette_ex @tread_fi perps vote here, speak up https://t.co/pTg5bxGqkV",
+          "id": "2127999777430446480",
+          "url": "https://x.com/corazonroj1903/status/2127999777430446480",
+          "views": 16,
+          "likes": 1
+        },
+        {
+          "text": "@silhouette_ex @tread_fi HyperEVM surge incoming https://t.co/KOx8HkxERp",
+          "id": "2129056607749231016",
+          "url": "https://x.com/corazonroj1903/status/2129056607749231016",
+          "views": 6,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1356606316593123330",
       "name": "TrustMeBro",
       "handle": "ZawWinHan1",
@@ -223680,30 +223711,6 @@
           "url": "https://x.com/Web3xAbhi/status/2123318570641952818",
           "views": 16,
           "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1714035509205315585",
-      "name": "corazonrojiblanco",
-      "handle": "corazonroj1903",
-      "followers": 2757,
-      "avatar": "https://pbs.twimg.com/profile_images/1742900432760950784/5VGBrUCK_normal.jpg",
-      "views": 16,
-      "likes": 1,
-      "posts": 1,
-      "mentions": 1,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Wed Dec 02 05:34:17 +0000 2026",
-      "lastPost": "Wed Dec 02 05:34:17 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@silhouette_ex @tread_fi perps vote here, speak up https://t.co/pTg5bxGqkV",
-          "id": "2127999777430446480",
-          "url": "https://x.com/corazonroj1903/status/2127999777430446480",
-          "views": 16,
-          "likes": 1
         }
       ]
     },
@@ -252682,6 +252689,30 @@
           "text": "@ArcherExchange_ @solana @tread_fi Solana keeps acquiring users, builders and traders! https://t.co/G0aSwt1iB8",
           "id": "2128151145952538758",
           "url": "https://x.com/CoinStatsIntern/status/2128151145952538758",
+          "views": 2,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "2597443380",
+      "name": "kodim 0615/kuningan",
+      "handle": "Kodim0615",
+      "followers": 2369,
+      "avatar": "https://pbs.twimg.com/profile_images/1780135219351425024/wKZjzKgj_normal.jpg",
+      "views": 2,
+      "likes": 0,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 03:31:46 +0000 2026",
+      "lastPost": "Sat Dec 05 03:31:46 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@silhouette_ex @tread_fi just vote, dont overthink it https://t.co/FNhSNVK32M",
+          "id": "2129056108342026447",
+          "url": "https://x.com/Kodim0615/status/2129056108342026447",
           "views": 2,
           "likes": 0
         }
