@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-10T22:10:24.001Z",
+  "updatedAt": "2026-12-11T23:01:52.903Z",
   "totals": {
-    "views": 12054456,
-    "likes": 130376,
-    "posts": 38092,
-    "users": 8318
+    "views": 12057168,
+    "likes": 130440,
+    "posts": 38114,
+    "users": 8326
   },
   "users": [
     {
@@ -115,16 +115,16 @@
       "id": "345918982",
       "name": "noorucn",
       "handle": "sportytechworld",
-      "followers": 1428,
+      "followers": 1430,
       "avatar": "https://pbs.twimg.com/profile_images/1944017942913630208/jdnYG3xs_normal.jpg",
-      "views": 643892,
-      "likes": 9336,
-      "posts": 1101,
-      "mentions": 1101,
+      "views": 645030,
+      "likes": 9367,
+      "posts": 1103,
+      "mentions": 1103,
       "cashtag": 22,
       "keyword": 86,
       "firstPost": "Thu Oct 09 09:51:27 +0000 2025",
-      "lastPost": "Mon Dec 07 21:15:43 +0000 2026",
+      "lastPost": "Thu Dec 10 11:15:56 +0000 2026",
       "topPosts": [
         {
           "text": "Everyone asks me if you can MM profitably on @tread_fi. This guy did $70-80M in volume over 2 weeks—profitably. Team of 5, he's a quant and one of the top market makers on @HyperliquidX. I've been picking his brain for days and been constantly talking  with him about how we can educate people to tread profitably.\n\nHere's how he does it.",
@@ -2884,16 +2884,16 @@
       "id": "1863580679549628416",
       "name": "BoldXBT",
       "handle": "boldxbt",
-      "followers": 352,
+      "followers": 353,
       "avatar": "https://pbs.twimg.com/profile_images/2034552584170524672/bo-58e5W_normal.jpg",
-      "views": 27749,
-      "likes": 594,
-      "posts": 149,
-      "mentions": 149,
+      "views": 27867,
+      "likes": 595,
+      "posts": 150,
+      "mentions": 150,
       "cashtag": 2,
       "keyword": 1,
       "firstPost": "Thu Nov 20 15:33:09 +0000 2025",
-      "lastPost": "Tue Dec 08 16:08:30 +0000 2026",
+      "lastPost": "Thu Dec 10 11:17:06 +0000 2026",
       "topPosts": [
         {
           "text": "Received 354 USDC in rewards this week just from running volume on the @tread_fi delta neutral & market making bot.\n\nMostly ran various stocks & metal on @OndoPerps\nNew week started and the rewards are looking even better already, starting from 125,000 up from 100,000 last week, so should be even better.\n\nIf you want access to ONDO Perps: https://t.co/CsmXaiY90T\n\nNot on Tread yet? idk what you’re doing:\nhttps://t.co/eVSh8wTGcA\n\nOndo is providing free volume by giving you 2-3x your cost.\n\nStart treading, don’t fade.",
@@ -5652,6 +5652,58 @@
       ]
     },
     {
+      "id": "1767112638222516224",
+      "name": "Fat Bear Walking",
+      "handle": "fatbearwalking",
+      "followers": 80,
+      "avatar": "https://pbs.twimg.com/profile_images/2097609574748688385/ReSnrK9f_normal.jpg",
+      "views": 11465,
+      "likes": 188,
+      "posts": 51,
+      "mentions": 51,
+      "cashtag": 3,
+      "keyword": 0,
+      "firstPost": "Fri Sep 11 05:44:03 +0000 2026",
+      "lastPost": "Thu Dec 10 05:39:43 +0000 2026",
+      "topPosts": [
+        {
+          "text": "I was quite late to seriously farming $TREAD.\n\nI saw people mentioned the project on X earlier this year, but I was preoccupied with my baby so I didn't think to join in.\n\nIt's not until I started coming back to crypto and tested @tread_fi out that I realized the project's potential.\n\nAnd my expectation became conviction when I saw the team shipped trading agents that are actually legit.\n\nI didn't get much from the airdrop, but there's no way I'm going to let an obvious opportunity pass by.\n\nSo I just went and started my TWAP when the orderbook was populated with people selling their airdrops.\n\nWe're currently in a market consolidation. I believe prices won't stay around this range for long once we resolve to the upside.",
+          "id": "2100263849194922280",
+          "url": "https://x.com/fatbearwalking/status/2100263849194922280",
+          "views": 3442,
+          "likes": 32
+        },
+        {
+          "text": "One of my favorite projects is about to TGE soon.\n\nWith every milestone that the team has achieved, I'm more convinced than ever of $TREAD going on a generational run this bull market.\n\nOnce traders understand the power of a full AI trading desk that @tread_fi offers, the repricing is inevitable.",
+          "id": "2098286428526698663",
+          "url": "https://x.com/fatbearwalking/status/2098286428526698663",
+          "views": 1388,
+          "likes": 18
+        },
+        {
+          "text": "The agents at @tread_fi have improved so much since the start.\n\nIt's hard to believe that it only take 15 seconds now for me to execute a DN position on two exchanges.\n\nAnd if I want, I can ask the agent to monitor and close the DN when funding flips for several periods.\n\nCrazy. https://t.co/xBzJmKyFY7",
+          "id": "2124545984089018663",
+          "url": "https://x.com/fatbearwalking/status/2124545984089018663",
+          "views": 1221,
+          "likes": 21
+        },
+        {
+          "text": "Updated my @tread_fi LFT Scalp Trader v10 → v11.\n\nScraped the complex multi-gates conditions. Having too many requirements caused a big issue: the trading never even got started in the 1st place.\n\nIt's really just comes down to catching a trade when a good opportunity is available. Trying to wait for all confluences defeat that purpose.",
+          "id": "2130715196931121328",
+          "url": "https://x.com/fatbearwalking/status/2130715196931121328",
+          "views": 554,
+          "likes": 13
+        },
+        {
+          "text": "Detailed summary of TIP-2 from @sportytechworld.\n\nThe gist of it is that you can be eligible for perps airdrop redistribution by how much fee savings you earned using @tread_fi.\n\nBasically, hold enough $TREAD in your wallet to get fees discount and generate a ton of volume.",
+          "id": "2104461303183974755",
+          "url": "https://x.com/fatbearwalking/status/2104461303183974755",
+          "views": 370,
+          "likes": 6
+        }
+      ]
+    },
+    {
       "id": "468373926",
       "name": "Sarcastinator.hl",
       "handle": "Not_A_De_Gen",
@@ -5804,58 +5856,6 @@
           "url": "https://x.com/jjdootss/status/2010938871861875014",
           "views": 451,
           "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "1767112638222516224",
-      "name": "Fat Bear Walking",
-      "handle": "fatbearwalking",
-      "followers": 80,
-      "avatar": "https://pbs.twimg.com/profile_images/2097609574748688385/ReSnrK9f_normal.jpg",
-      "views": 11382,
-      "likes": 187,
-      "posts": 49,
-      "mentions": 49,
-      "cashtag": 3,
-      "keyword": 0,
-      "firstPost": "Fri Sep 11 05:44:03 +0000 2026",
-      "lastPost": "Wed Dec 09 17:25:10 +0000 2026",
-      "topPosts": [
-        {
-          "text": "I was quite late to seriously farming $TREAD.\n\nI saw people mentioned the project on X earlier this year, but I was preoccupied with my baby so I didn't think to join in.\n\nIt's not until I started coming back to crypto and tested @tread_fi out that I realized the project's potential.\n\nAnd my expectation became conviction when I saw the team shipped trading agents that are actually legit.\n\nI didn't get much from the airdrop, but there's no way I'm going to let an obvious opportunity pass by.\n\nSo I just went and started my TWAP when the orderbook was populated with people selling their airdrops.\n\nWe're currently in a market consolidation. I believe prices won't stay around this range for long once we resolve to the upside.",
-          "id": "2100263849194922280",
-          "url": "https://x.com/fatbearwalking/status/2100263849194922280",
-          "views": 3442,
-          "likes": 32
-        },
-        {
-          "text": "One of my favorite projects is about to TGE soon.\n\nWith every milestone that the team has achieved, I'm more convinced than ever of $TREAD going on a generational run this bull market.\n\nOnce traders understand the power of a full AI trading desk that @tread_fi offers, the repricing is inevitable.",
-          "id": "2098286428526698663",
-          "url": "https://x.com/fatbearwalking/status/2098286428526698663",
-          "views": 1388,
-          "likes": 18
-        },
-        {
-          "text": "The agents at @tread_fi have improved so much since the start.\n\nIt's hard to believe that it only take 15 seconds now for me to execute a DN position on two exchanges.\n\nAnd if I want, I can ask the agent to monitor and close the DN when funding flips for several periods.\n\nCrazy. https://t.co/xBzJmKyFY7",
-          "id": "2124545984089018663",
-          "url": "https://x.com/fatbearwalking/status/2124545984089018663",
-          "views": 1221,
-          "likes": 21
-        },
-        {
-          "text": "Updated my @tread_fi LFT Scalp Trader v10 → v11.\n\nScraped the complex multi-gates conditions. Having too many requirements caused a big issue: the trading never even got started in the 1st place.\n\nIt's really just comes down to catching a trade when a good opportunity is available. Trying to wait for all confluences defeat that purpose.",
-          "id": "2130715196931121328",
-          "url": "https://x.com/fatbearwalking/status/2130715196931121328",
-          "views": 554,
-          "likes": 13
-        },
-        {
-          "text": "Detailed summary of TIP-2 from @sportytechworld.\n\nThe gist of it is that you can be eligible for perps airdrop redistribution by how much fee savings you earned using @tread_fi.\n\nBasically, hold enough $TREAD in your wallet to get fees discount and generate a ton of volume.",
-          "id": "2104461303183974755",
-          "url": "https://x.com/fatbearwalking/status/2104461303183974755",
-          "views": 370,
-          "likes": 6
         }
       ]
     },
@@ -22122,6 +22122,58 @@
       ]
     },
     {
+      "id": "1643127409712181249",
+      "name": "Ronin | PerpDEX",
+      "handle": "Ronin9x",
+      "followers": 1654,
+      "avatar": "https://pbs.twimg.com/profile_images/2038175158154977280/5cG0ffcX_normal.jpg",
+      "views": 1559,
+      "likes": 60,
+      "posts": 29,
+      "mentions": 29,
+      "cashtag": 1,
+      "keyword": 0,
+      "firstPost": "Sun Jun 21 08:21:44 +0000 2026",
+      "lastPost": "Thu Dec 10 04:07:45 +0000 2026",
+      "topPosts": [
+        {
+          "text": "What makes a strong team?\n\nLook at the token. Tokens don't lie\n\nethereum:0x31eea0edeb85b0cb65c1400bd2f4e487fd61b537 is a great token from @tread_fi https://t.co/7aPMh1J0gl",
+          "id": "2126222031801008310",
+          "url": "https://x.com/Ronin9x/status/2126222031801008310",
+          "views": 440,
+          "likes": 22
+        },
+        {
+          "text": "Great collab between @tread_fi and @TxFlow_L1 \n\nI shared ethereum:0x31eea0edeb85b0cb65c1400bd2f4e487fd61b537 back at $0.37 \n\nIf you bought then, stake it on @tread_fi to get lower trading fees",
+          "id": "2118736688449307002",
+          "url": "https://x.com/Ronin9x/status/2118736688449307002",
+          "views": 332,
+          "likes": 17
+        },
+        {
+          "text": "@Peter_rock07 @nadoHQ @tradexyz @tread_fi @slx_fi @get_truenorth @ProprXYZ @novadotmarkets @tradehotstuff @hellotradeapp @papertrade_xyz @pacifica_fi bro",
+          "id": "2068610306230866057",
+          "url": "https://x.com/Ronin9x/status/2068610306230866057",
+          "views": 84,
+          "likes": 0
+        },
+        {
+          "text": "@Damthanhha22 @tread_fi Bạn bú à. Mình ko chơi con này mà thấy sản phẩm cũng ổn theo dõi xổ số tí😂",
+          "id": "2100245075800543725",
+          "url": "https://x.com/Ronin9x/status/2100245075800543725",
+          "views": 70,
+          "likes": 1
+        },
+        {
+          "text": "@Damthanhha22 @tread_fi https://t.co/BbCbJi1JNL\nĐây nè ông",
+          "id": "2100248284946391480",
+          "url": "https://x.com/Ronin9x/status/2100248284946391480",
+          "views": 59,
+          "likes": 2
+        }
+      ]
+    },
+    {
       "id": "1932420633172058112",
       "name": "forotney",
       "handle": "forotney",
@@ -22363,58 +22415,6 @@
           "id": "2062204193864355998",
           "url": "https://x.com/LennoxxCartel/status/2062204193864355998",
           "views": 127,
-          "likes": 2
-        }
-      ]
-    },
-    {
-      "id": "1643127409712181249",
-      "name": "Ronin | PerpDEX",
-      "handle": "Ronin9x",
-      "followers": 1595,
-      "avatar": "https://pbs.twimg.com/profile_images/2038175158154977280/5cG0ffcX_normal.jpg",
-      "views": 1523,
-      "likes": 59,
-      "posts": 28,
-      "mentions": 28,
-      "cashtag": 1,
-      "keyword": 0,
-      "firstPost": "Sun Jun 21 08:21:44 +0000 2026",
-      "lastPost": "Fri Nov 27 07:50:10 +0000 2026",
-      "topPosts": [
-        {
-          "text": "What makes a strong team?\n\nLook at the token. Tokens don't lie\n\nethereum:0x31eea0edeb85b0cb65c1400bd2f4e487fd61b537 is a great token from @tread_fi https://t.co/7aPMh1J0gl",
-          "id": "2126222031801008310",
-          "url": "https://x.com/Ronin9x/status/2126222031801008310",
-          "views": 440,
-          "likes": 22
-        },
-        {
-          "text": "Great collab between @tread_fi and @TxFlow_L1 \n\nI shared ethereum:0x31eea0edeb85b0cb65c1400bd2f4e487fd61b537 back at $0.37 \n\nIf you bought then, stake it on @tread_fi to get lower trading fees",
-          "id": "2118736688449307002",
-          "url": "https://x.com/Ronin9x/status/2118736688449307002",
-          "views": 332,
-          "likes": 17
-        },
-        {
-          "text": "@Peter_rock07 @nadoHQ @tradexyz @tread_fi @slx_fi @get_truenorth @ProprXYZ @novadotmarkets @tradehotstuff @hellotradeapp @papertrade_xyz @pacifica_fi bro",
-          "id": "2068610306230866057",
-          "url": "https://x.com/Ronin9x/status/2068610306230866057",
-          "views": 84,
-          "likes": 0
-        },
-        {
-          "text": "@Damthanhha22 @tread_fi Bạn bú à. Mình ko chơi con này mà thấy sản phẩm cũng ổn theo dõi xổ số tí😂",
-          "id": "2100245075800543725",
-          "url": "https://x.com/Ronin9x/status/2100245075800543725",
-          "views": 70,
-          "likes": 1
-        },
-        {
-          "text": "@Damthanhha22 @tread_fi https://t.co/BbCbJi1JNL\nĐây nè ông",
-          "id": "2100248284946391480",
-          "url": "https://x.com/Ronin9x/status/2100248284946391480",
-          "views": 59,
           "likes": 2
         }
       ]
@@ -42834,6 +42834,58 @@
       ]
     },
     {
+      "id": "1380472121948798977",
+      "name": "Trader—汤老湿.XTEN（主打交易，提升段位中）",
+      "handle": "PerpTraderKing",
+      "followers": 544,
+      "avatar": "https://pbs.twimg.com/profile_images/2039218175016075264/6eEQj-to_normal.jpg",
+      "views": 628,
+      "likes": 14,
+      "posts": 8,
+      "mentions": 8,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Wed Apr 08 07:36:38 +0000 2026",
+      "lastPost": "Thu Dec 10 04:08:32 +0000 2026",
+      "topPosts": [
+        {
+          "text": "许久没看 @tread_fi 了，没想到这么猛。\n捏在手里的空投很舒服。\n谢谢你 @davidyjeong \n谢谢 @tread_fi 团队全体 https://t.co/3hv531x263",
+          "id": "2130845677005705698",
+          "url": "https://x.com/PerpTraderKing/status/2130845677005705698",
+          "views": 449,
+          "likes": 11
+        },
+        {
+          "text": "不知不觉间，依然这么多量了\n整体还是亏损大于盈利，不过好在有积分作为安全垫\n\n祝愿 @tread_fi 越来越好，也希望能够开发出越来越好的策略 https://t.co/DDQVyjaFJ3",
+          "id": "2041782252426911955",
+          "url": "https://x.com/PerpTraderKing/status/2041782252426911955",
+          "views": 43,
+          "likes": 1
+        },
+        {
+          "text": "@Ronin9x @tread_fi @davidyjeong Just hold",
+          "id": "2130877297842602045",
+          "url": "https://x.com/PerpTraderKing/status/2130877297842602045",
+          "views": 30,
+          "likes": 0
+        },
+        {
+          "text": "@0xbeiu @tread_fi that's true？\nLFG https://t.co/UabBjGEw6p",
+          "id": "2097506966675636308",
+          "url": "https://x.com/PerpTraderKing/status/2097506966675636308",
+          "views": 26,
+          "likes": 0
+        },
+        {
+          "text": "@OG_Branxi @tread_fi @davidyjeong want it too",
+          "id": "2074437376580177948",
+          "url": "https://x.com/PerpTraderKing/status/2074437376580177948",
+          "views": 24,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1460437471926231042",
       "name": "Frankiko.hl",
       "handle": "frankiko_hl",
@@ -47275,6 +47327,58 @@
       ]
     },
     {
+      "id": "1310733320225992704",
+      "name": "TheeGianttStarr☀ (💜,💛)",
+      "handle": "FineBoy_Larey",
+      "followers": 2482,
+      "avatar": "https://pbs.twimg.com/profile_images/2099104839439691776/HXoawQBU_normal.jpg",
+      "views": 524,
+      "likes": 5,
+      "posts": 7,
+      "mentions": 7,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Mon Jan 05 09:59:24 +0000 2026",
+      "lastPost": "Thu Dec 10 06:09:23 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@onchainmonk @tread_fi Hugeee! Congrats Monk.🎉\n\nYou’re cooking harder with Variational soon.",
+          "id": "2100235628566790293",
+          "url": "https://x.com/FineBoy_Larey/status/2100235628566790293",
+          "views": 357,
+          "likes": 2
+        },
+        {
+          "text": "@VictorTopDefiG @tread_fi Congrats brother.🎉",
+          "id": "2100235814277972289",
+          "url": "https://x.com/FineBoy_Larey/status/2100235814277972289",
+          "views": 40,
+          "likes": 1
+        },
+        {
+          "text": "@layerle0 @tread_fi Bro is on profits already. Gm brother.",
+          "id": "2013836118622355662",
+          "url": "https://x.com/FineBoy_Larey/status/2013836118622355662",
+          "views": 38,
+          "likes": 0
+        },
+        {
+          "text": "@PerpTraderKing @tread_fi @davidyjeong Good trade.",
+          "id": "2130907713357963447",
+          "url": "https://x.com/FineBoy_Larey/status/2130907713357963447",
+          "views": 30,
+          "likes": 1
+        },
+        {
+          "text": "@Ralph2sol @OndoPerps @tread_fi Congratulations Goose. You cooked!",
+          "id": "2130006630565822518",
+          "url": "https://x.com/FineBoy_Larey/status/2130006630565822518",
+          "views": 25,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "427229455",
       "name": "SİGMUND.ETH",
       "handle": "21_sigmund",
@@ -49121,58 +49225,6 @@
       ]
     },
     {
-      "id": "1310733320225992704",
-      "name": "TheeGianttStarr☀ (💜,💛)",
-      "handle": "FineBoy_Larey",
-      "followers": 2480,
-      "avatar": "https://pbs.twimg.com/profile_images/2099104839439691776/HXoawQBU_normal.jpg",
-      "views": 494,
-      "likes": 4,
-      "posts": 6,
-      "mentions": 6,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Mon Jan 05 09:59:24 +0000 2026",
-      "lastPost": "Mon Dec 07 18:28:48 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@onchainmonk @tread_fi Hugeee! Congrats Monk.🎉\n\nYou’re cooking harder with Variational soon.",
-          "id": "2100235628566790293",
-          "url": "https://x.com/FineBoy_Larey/status/2100235628566790293",
-          "views": 357,
-          "likes": 2
-        },
-        {
-          "text": "@VictorTopDefiG @tread_fi Congrats brother.🎉",
-          "id": "2100235814277972289",
-          "url": "https://x.com/FineBoy_Larey/status/2100235814277972289",
-          "views": 40,
-          "likes": 1
-        },
-        {
-          "text": "@layerle0 @tread_fi Bro is on profits already. Gm brother.",
-          "id": "2013836118622355662",
-          "url": "https://x.com/FineBoy_Larey/status/2013836118622355662",
-          "views": 38,
-          "likes": 0
-        },
-        {
-          "text": "@Ralph2sol @OndoPerps @tread_fi Congratulations Goose. You cooked!",
-          "id": "2130006630565822518",
-          "url": "https://x.com/FineBoy_Larey/status/2130006630565822518",
-          "views": 25,
-          "likes": 1
-        },
-        {
-          "text": "@susixam @tread_fi bro is now Variational-coded.",
-          "id": "2008116111875912037",
-          "url": "https://x.com/FineBoy_Larey/status/2008116111875912037",
-          "views": 18,
-          "likes": 0
-        }
-      ]
-    },
-    {
       "id": "1501872840173395968",
       "name": ".kayy | (rise up arc) ✦",
       "handle": "1kaylanii",
@@ -49902,6 +49954,58 @@
           "id": "2057740946284953759",
           "url": "https://x.com/AmakuBenedictC2/status/2057740946284953759",
           "views": 24,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1799772086887464960",
+      "name": "Goodness",
+      "handle": "zilcxx",
+      "followers": 606,
+      "avatar": "https://pbs.twimg.com/profile_images/2119142143184846848/8UkFpJJa_normal.jpg",
+      "views": 480,
+      "likes": 6,
+      "posts": 11,
+      "mentions": 11,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Sun Oct 04 08:10:27 +0000 2026",
+      "lastPost": "Thu Dec 10 11:16:36 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@sportytechworld @ProprXYZ @tread_fi I’m gonna try this.",
+          "id": "2107122539147268368",
+          "url": "https://x.com/zilcxx/status/2107122539147268368",
+          "views": 121,
+          "likes": 1
+        },
+        {
+          "text": "@sportytechworld @OndoPerps @tread_fi All the best",
+          "id": "2127694373337149876",
+          "url": "https://x.com/zilcxx/status/2127694373337149876",
+          "views": 69,
+          "likes": 1
+        },
+        {
+          "text": "@sportytechworld @tread_fi @davidyjeong Well deserved sir.",
+          "id": "2129842817703071851",
+          "url": "https://x.com/zilcxx/status/2129842817703071851",
+          "views": 47,
+          "likes": 1
+        },
+        {
+          "text": "@DeFiVoyager_X @tread_fi Interesting cpm",
+          "id": "2112635236076949643",
+          "url": "https://x.com/zilcxx/status/2112635236076949643",
+          "views": 43,
+          "likes": 0
+        },
+        {
+          "text": "@tread_fi Gtread",
+          "id": "2116427048663355890",
+          "url": "https://x.com/zilcxx/status/2116427048663355890",
+          "views": 42,
           "likes": 0
         }
       ]
@@ -52733,58 +52837,6 @@
           "url": "https://x.com/aly0sh4/status/1991221346601255173",
           "views": 441,
           "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "1799772086887464960",
-      "name": "Goodness",
-      "handle": "zilcxx",
-      "followers": 606,
-      "avatar": "https://pbs.twimg.com/profile_images/2119142143184846848/8UkFpJJa_normal.jpg",
-      "views": 441,
-      "likes": 5,
-      "posts": 10,
-      "mentions": 10,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Sun Oct 04 08:10:27 +0000 2026",
-      "lastPost": "Mon Dec 07 07:37:52 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@sportytechworld @ProprXYZ @tread_fi I’m gonna try this.",
-          "id": "2107122539147268368",
-          "url": "https://x.com/zilcxx/status/2107122539147268368",
-          "views": 121,
-          "likes": 1
-        },
-        {
-          "text": "@sportytechworld @OndoPerps @tread_fi All the best",
-          "id": "2127694373337149876",
-          "url": "https://x.com/zilcxx/status/2127694373337149876",
-          "views": 69,
-          "likes": 1
-        },
-        {
-          "text": "@sportytechworld @tread_fi @davidyjeong Well deserved sir.",
-          "id": "2129842817703071851",
-          "url": "https://x.com/zilcxx/status/2129842817703071851",
-          "views": 47,
-          "likes": 1
-        },
-        {
-          "text": "@DeFiVoyager_X @tread_fi Interesting cpm",
-          "id": "2112635236076949643",
-          "url": "https://x.com/zilcxx/status/2112635236076949643",
-          "views": 43,
-          "likes": 0
-        },
-        {
-          "text": "@tread_fi Gtread",
-          "id": "2116427048663355890",
-          "url": "https://x.com/zilcxx/status/2116427048663355890",
-          "views": 42,
-          "likes": 0
         }
       ]
     },
@@ -69375,6 +69427,37 @@
           "id": "2107433775017922565",
           "url": "https://x.com/drink_anju/status/2107433775017922565",
           "views": 291,
+          "likes": 2
+        }
+      ]
+    },
+    {
+      "id": "1548561744427372544",
+      "name": "Solana Community",
+      "handle": "SolCommunityy",
+      "followers": 92538,
+      "avatar": "https://pbs.twimg.com/profile_images/2104757923935379456/zgigu2Up_normal.jpg",
+      "views": 291,
+      "likes": 10,
+      "posts": 2,
+      "mentions": 2,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu Dec 10 08:58:36 +0000 2026",
+      "lastPost": "Thu Dec 10 14:41:42 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@reflectmoney @pascaldottrade @Circular_fi @joinfrontier @RIFTHQ @ripcars @Slabzapp @Titan_Exchange @tread_fi @cloak_ag 15 projects to keep on your radar:\n\n• @reflectmoney\n• @pascaldottrade\n• @getclocked\n• @trypepper\n• @getclocked\n• @trypepper\n• @Circular_fi\n• @joinfrontier\n• @RIFTHQ\n• @usegardenly\n• @ripcars\n• @seedplex_io\n• @tread_fi\n• @Titan_Exchange\n• @Slabzapp",
+          "id": "2130950296058966323",
+          "url": "https://x.com/SolCommunityy/status/2130950296058966323",
+          "views": 227,
+          "likes": 8
+        },
+        {
+          "text": "@MineWithRuby @reflectmoney @pascaldottrade @Circular_fi @joinfrontier @RIFTHQ @ripcars @Slabzapp @Titan_Exchange @tread_fi @cloak_ag Ha, fair - there is always one more builder that deserves a spot. Who would you add to the list?",
+          "id": "2131036641242591593",
+          "url": "https://x.com/SolCommunityy/status/2131036641242591593",
+          "views": 64,
           "likes": 2
         }
       ]
@@ -98206,6 +98289,37 @@
       ]
     },
     {
+      "id": "2035378603702321153",
+      "name": "Doran 🔸",
+      "handle": "0xDoran_NFT",
+      "followers": 10996,
+      "avatar": "https://pbs.twimg.com/profile_images/2124287286640791552/YTPtKddQ_normal.jpg",
+      "views": 162,
+      "likes": 0,
+      "posts": 2,
+      "mentions": 2,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Tue Dec 01 10:07:12 +0000 2026",
+      "lastPost": "Thu Dec 10 11:53:46 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@sportytechworld @OndoPerps @tread_fi Season 2 is a good deal. That's a big reward",
+          "id": "2130994378412060691",
+          "url": "https://x.com/0xDoran_NFT/status/2130994378412060691",
+          "views": 105,
+          "likes": 0
+        },
+        {
+          "text": "@sportytechworld @OndoPerps @tread_fi How many volumes according to the current number of points, bro?",
+          "id": "2127706067836838289",
+          "url": "https://x.com/0xDoran_NFT/status/2127706067836838289",
+          "views": 57,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1552473778294329344",
       "name": "胖橘",
       "handle": "PanchiGoji",
@@ -102492,58 +102606,6 @@
           "id": "2094376245261648054",
           "url": "https://x.com/qwerty_ytrevvq/status/2094376245261648054",
           "views": 34,
-          "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "1380472121948798977",
-      "name": "汤老湿",
-      "handle": "PerpTraderKing",
-      "followers": 1053,
-      "avatar": "https://pbs.twimg.com/profile_images/2039218175016075264/6eEQj-to_normal.jpg",
-      "views": 149,
-      "likes": 3,
-      "posts": 6,
-      "mentions": 6,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Wed Apr 08 07:36:38 +0000 2026",
-      "lastPost": "Fri Sep 18 02:54:53 +0000 2026",
-      "topPosts": [
-        {
-          "text": "不知不觉间，依然这么多量了\n整体还是亏损大于盈利，不过好在有积分作为安全垫\n\n祝愿 @tread_fi 越来越好，也希望能够开发出越来越好的策略 https://t.co/DDQVyjaFJ3",
-          "id": "2041782252426911955",
-          "url": "https://x.com/PerpTraderKing/status/2041782252426911955",
-          "views": 43,
-          "likes": 1
-        },
-        {
-          "text": "@0xbeiu @tread_fi that's true？\nLFG https://t.co/UabBjGEw6p",
-          "id": "2097506966675636308",
-          "url": "https://x.com/PerpTraderKing/status/2097506966675636308",
-          "views": 26,
-          "likes": 0
-        },
-        {
-          "text": "@OG_Branxi @tread_fi @davidyjeong want it too",
-          "id": "2074437376580177948",
-          "url": "https://x.com/PerpTraderKing/status/2074437376580177948",
-          "views": 24,
-          "likes": 1
-        },
-        {
-          "text": "虽然，但是\n总之还是不错的空投\n@tread_fi thx https://t.co/CWDujIv5ef",
-          "id": "2100780572922790328",
-          "url": "https://x.com/PerpTraderKing/status/2100780572922790328",
-          "views": 24,
-          "likes": 0
-        },
-        {
-          "text": "LFG\n@tread_fi https://t.co/Bm8rrA9tGp",
-          "id": "2042265694860189731",
-          "url": "https://x.com/PerpTraderKing/status/2042265694860189731",
-          "views": 22,
           "likes": 1
         }
       ]
@@ -127174,6 +127236,37 @@
       ]
     },
     {
+      "id": "1366456454169952261",
+      "name": "Testovsky",
+      "handle": "testovsky_eth",
+      "followers": 1575,
+      "avatar": "https://pbs.twimg.com/profile_images/1924209890169364480/4uEDB70N_normal.jpg",
+      "views": 97,
+      "likes": 1,
+      "posts": 2,
+      "mentions": 2,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu Oct 01 20:46:01 +0000 2026",
+      "lastPost": "Thu Dec 10 02:23:22 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@DeFiVoyager_X @tread_fi Nice joke with variational but I get the idea",
+          "id": "2105761171210916319",
+          "url": "https://x.com/testovsky_eth/status/2105761171210916319",
+          "views": 59,
+          "likes": 0
+        },
+        {
+          "text": "@PerpTraderKing @tread_fi @davidyjeong well played",
+          "id": "2130850832115802471",
+          "url": "https://x.com/testovsky_eth/status/2130850832115802471",
+          "views": 38,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1960146483715391488",
       "name": "Checkpoint",
       "handle": "CheckpointEX",
@@ -132856,6 +132949,37 @@
           "id": "2007817537908793455",
           "url": "https://x.com/StMaslov07/status/2007817537908793455",
           "views": 35,
+          "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "2032442981970763777",
+      "name": "Ruby Pool",
+      "handle": "MineWithRuby",
+      "followers": 357,
+      "avatar": "https://pbs.twimg.com/profile_images/2047163602684280832/a4xZ3HE-_normal.jpg",
+      "views": 89,
+      "likes": 4,
+      "posts": 2,
+      "mentions": 2,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu Dec 10 09:55:16 +0000 2026",
+      "lastPost": "Thu Dec 10 14:45:43 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@SolCommunityy @reflectmoney @pascaldottrade @Circular_fi @joinfrontier @RIFTHQ @ripcars @Slabzapp @Titan_Exchange @tread_fi @cloak_ag I feel like one is missing 🤔",
+          "id": "2130964557065838739",
+          "url": "https://x.com/MineWithRuby/status/2130964557065838739",
+          "views": 62,
+          "likes": 3
+        },
+        {
+          "text": "@SolCommunityy @reflectmoney @pascaldottrade @Circular_fi @joinfrontier @RIFTHQ @ripcars @Slabzapp @Titan_Exchange @tread_fi @cloak_ag Mmm, l feel like there might be some more red on there soon, so that could be a hint 😏",
+          "id": "2131037649561641083",
+          "url": "https://x.com/MineWithRuby/status/2131037649561641083",
+          "views": 27,
           "likes": 1
         }
       ]
@@ -158000,30 +158124,6 @@
       ]
     },
     {
-      "id": "1366456454169952261",
-      "name": "Testovsky 🍪",
-      "handle": "testovsky_eth",
-      "followers": 1514,
-      "avatar": "https://pbs.twimg.com/profile_images/1924209890169364480/4uEDB70N_normal.jpg",
-      "views": 59,
-      "likes": 0,
-      "posts": 1,
-      "mentions": 1,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Thu Oct 01 20:46:01 +0000 2026",
-      "lastPost": "Thu Oct 01 20:46:01 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@DeFiVoyager_X @tread_fi Nice joke with variational but I get the idea",
-          "id": "2105761171210916319",
-          "url": "https://x.com/testovsky_eth/status/2105761171210916319",
-          "views": 59,
-          "likes": 0
-        }
-      ]
-    },
-    {
       "id": "1644785173614170112",
       "name": "Lynor ⛓️",
       "handle": "lynoronchain",
@@ -159492,6 +159592,30 @@
       ]
     },
     {
+      "id": "1933351782677123072",
+      "name": "pascal",
+      "handle": "pascaldottrade",
+      "followers": 4242,
+      "avatar": "https://pbs.twimg.com/profile_images/1993731269293674497/pjFrPXQf_normal.jpg",
+      "views": 58,
+      "likes": 0,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu Dec 10 16:48:22 +0000 2026",
+      "lastPost": "Thu Dec 10 16:48:22 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@SolCommunityy @reflectmoney @Circular_fi @joinfrontier @RIFTHQ @ripcars @Slabzapp @Titan_Exchange @tread_fi @cloak_ag pascal 🤝 solana",
+          "id": "2131068517873279219",
+          "url": "https://x.com/pascaldottrade/status/2131068517873279219",
+          "views": 58,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1760214968186949632",
       "name": "0xGoku ($/acc)",
       "handle": "Goku_Seiyan",
@@ -160574,30 +160698,6 @@
           "url": "https://x.com/SerCryptoMuse/status/2118738844585455690",
           "views": 57,
           "likes": 2
-        }
-      ]
-    },
-    {
-      "id": "2035378603702321153",
-      "name": "Doran",
-      "handle": "0xDoran_NFT",
-      "followers": 10724,
-      "avatar": "https://pbs.twimg.com/profile_images/2124287286640791552/YTPtKddQ_normal.jpg",
-      "views": 57,
-      "likes": 0,
-      "posts": 1,
-      "mentions": 1,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Tue Dec 01 10:07:12 +0000 2026",
-      "lastPost": "Tue Dec 01 10:07:12 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@sportytechworld @OndoPerps @tread_fi How many volumes according to the current number of points, bro?",
-          "id": "2127706067836838289",
-          "url": "https://x.com/0xDoran_NFT/status/2127706067836838289",
-          "views": 57,
-          "likes": 0
         }
       ]
     },
@@ -168157,6 +168257,30 @@
       ]
     },
     {
+      "id": "1882868496603734017",
+      "name": "Jonny$Bitcoin",
+      "handle": "Jonny5digi",
+      "followers": 1667,
+      "avatar": "https://pbs.twimg.com/profile_images/2006914947201093632/0XpTr5Gn_normal.jpg",
+      "views": 50,
+      "likes": 0,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu Dec 10 23:13:18 +0000 2026",
+      "lastPost": "Thu Dec 10 23:13:18 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@SolCommunityy @reflectmoney @pascaldottrade @Circular_fi @joinfrontier @RIFTHQ @ripcars @Slabzapp @Titan_Exchange @tread_fi @cloak_ag @solonchainx @solonchain.io",
+          "id": "2131165387102245272",
+          "url": "https://x.com/Jonny5digi/status/2131165387102245272",
+          "views": 50,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1744989450726162432",
       "name": "jays | the crazy zipper | zk/acc",
       "handle": "zkjays",
@@ -171524,6 +171648,30 @@
           "text": "@sam6170 @perpltrade @tread_fi Another win in the bag✅",
           "id": "2124081480230142460",
           "url": "https://x.com/careless_bond/status/2124081480230142460",
+          "views": 47,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1412485443518701569",
+      "name": "Sokka",
+      "handle": "xsokkaa",
+      "followers": 75,
+      "avatar": "https://pbs.twimg.com/profile_images/2099589814785916928/lsrkT4sN_normal.jpg",
+      "views": 47,
+      "likes": 0,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu Dec 10 11:27:51 +0000 2026",
+      "lastPost": "Thu Dec 10 11:27:51 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@SolCommunityy @reflectmoney @pascaldottrade @Circular_fi @joinfrontier @RIFTHQ @ripcars @Slabzapp @Titan_Exchange @tread_fi @cloak_ag @privacycashfun not in this list is diabolical",
+          "id": "2130987856638435580",
+          "url": "https://x.com/xsokkaa/status/2130987856638435580",
           "views": 47,
           "likes": 0
         }
@@ -175839,6 +175987,30 @@
           "url": "https://x.com/paul_markout/status/2122453107737276857",
           "views": 44,
           "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "2122034118842073088",
+      "name": "aqevu",
+      "handle": "aqevu1",
+      "followers": 562,
+      "avatar": "https://pbs.twimg.com/profile_images/2130405278537457664/B3Iy4bcl_normal.png",
+      "views": 44,
+      "likes": 1,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu Dec 10 14:52:00 +0000 2026",
+      "lastPost": "Thu Dec 10 14:52:00 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@SolCommunityy @reflectmoney @pascaldottrade @Circular_fi @joinfrontier @RIFTHQ @ripcars @Slabzapp @Titan_Exchange @tread_fi @cloak_ag @aqevu1",
+          "id": "2131039234379104688",
+          "url": "https://x.com/aqevu1/status/2131039234379104688",
+          "views": 44,
+          "likes": 1
         }
       ]
     },
@@ -188781,6 +188953,30 @@
       ]
     },
     {
+      "id": "192971791",
+      "name": "ColdNCursed",
+      "handle": "ColdNCursed",
+      "followers": 73,
+      "avatar": "https://pbs.twimg.com/profile_images/2093581218667229185/dEVLkhDq_normal.jpg",
+      "views": 35,
+      "likes": 0,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu Dec 10 14:09:33 +0000 2026",
+      "lastPost": "Thu Dec 10 14:09:33 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@SolCommunityy @reflectmoney @pascaldottrade @Circular_fi @joinfrontier @RIFTHQ @ripcars @Slabzapp @Titan_Exchange @tread_fi @cloak_ag My vote is on Byrrgis.",
+          "id": "2131028550245368175",
+          "url": "https://x.com/ColdNCursed/status/2131028550245368175",
+          "views": 35,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1207781538978553856",
       "name": "Brian",
       "handle": "cryptoboru",
@@ -193969,6 +194165,30 @@
           "text": "@ArcherExchange_ @solana @tread_fi Win",
           "id": "2128174635602854283",
           "url": "https://x.com/zexi_sol/status/2128174635602854283",
+          "views": 32,
+          "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "2106873205168431104",
+      "name": "Automous Foundation",
+      "handle": "automousfdn",
+      "followers": 11,
+      "avatar": "https://pbs.twimg.com/profile_images/2106876180972638208/mllqcxxC_normal.jpg",
+      "views": 32,
+      "likes": 1,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Thu Dec 10 15:24:54 +0000 2026",
+      "lastPost": "Thu Dec 10 15:24:54 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@SolCommunityy @reflectmoney @pascaldottrade @Circular_fi @joinfrontier @RIFTHQ @ripcars @Slabzapp @Titan_Exchange @tread_fi @cloak_ag 🗑 ♻️",
+          "id": "2131047513620914622",
+          "url": "https://x.com/automousfdn/status/2131047513620914622",
           "views": 32,
           "likes": 1
         }
