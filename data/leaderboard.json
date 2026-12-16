@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T02:02:26.639Z",
+  "updatedAt": "2026-12-16T16:52:28.036Z",
   "totals": {
-    "views": 12065638,
-    "likes": 130598,
-    "posts": 38175,
+    "views": 12067364,
+    "likes": 130643,
+    "posts": 38184,
     "users": 8332
   },
   "users": [
@@ -63,12 +63,12 @@
       "id": "1303818183116292099",
       "name": "as required.",
       "handle": "0xasrequired",
-      "followers": 6182,
+      "followers": 6178,
       "avatar": "https://pbs.twimg.com/profile_images/2008919984106262528/H98QoUHQ_normal.jpg",
-      "views": 962366,
-      "likes": 5940,
-      "posts": 699,
-      "mentions": 699,
+      "views": 963871,
+      "likes": 5981,
+      "posts": 703,
+      "mentions": 703,
       "cashtag": 5,
       "keyword": 0,
       "firstPost": "Thu Oct 16 23:59:03 +0000 2025",
@@ -115,12 +115,12 @@
       "id": "345918982",
       "name": "noorucn",
       "handle": "sportytechworld",
-      "followers": 1433,
+      "followers": 1434,
       "avatar": "https://pbs.twimg.com/profile_images/1944017942913630208/jdnYG3xs_normal.jpg",
-      "views": 645096,
-      "likes": 9368,
-      "posts": 1104,
-      "mentions": 1104,
+      "views": 645163,
+      "likes": 9369,
+      "posts": 1105,
+      "mentions": 1105,
       "cashtag": 22,
       "keyword": 86,
       "firstPost": "Thu Oct 09 09:51:27 +0000 2025",
@@ -8013,10 +8013,10 @@
       "handle": "klirphyy",
       "followers": 2549,
       "avatar": "https://pbs.twimg.com/profile_images/2101815315445469184/CHoPCSdb_normal.jpg",
-      "views": 7163,
-      "likes": 71,
-      "posts": 90,
-      "mentions": 90,
+      "views": 7211,
+      "likes": 72,
+      "posts": 91,
+      "mentions": 91,
       "cashtag": 1,
       "keyword": 3,
       "firstPost": "Tue Nov 18 02:41:00 +0000 2025",
@@ -9366,6 +9366,58 @@
       ]
     },
     {
+      "id": "1091354242345062405",
+      "name": "LTP",
+      "handle": "LykkeTrading",
+      "followers": 759,
+      "avatar": "https://pbs.twimg.com/profile_images/1334243317886889984/T9fVUd_t_normal.jpg",
+      "views": 5733,
+      "likes": 132,
+      "posts": 62,
+      "mentions": 62,
+      "cashtag": 2,
+      "keyword": 1,
+      "firstPost": "Thu Sep 17 13:27:30 +0000 2026",
+      "lastPost": "Tue Dec 15 11:03:41 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Is this really ethereum:0x31eea0edeb85b0cb65c1400bd2f4e487fd61b537 from @tread_fi @treadfoundation with CEO @davidyjeong ?\n\nPlease confirm @UBC_Conference",
+          "id": "2123001727737577932",
+          "url": "https://x.com/LykkeTrading/status/2123001727737577932",
+          "views": 519,
+          "likes": 7
+        },
+        {
+          "text": "OMG @hikarypool7 @sportytechworld @OG_Branxi check this.\n\nAll we need now @krakenpro is becoming a supported exchange on @tread_fi for api spot and prep futures trading.\n\nethereum:0x31eea0edeb85b0cb65c1400bd2f4e487fd61b537",
+          "id": "2103143567833383003",
+          "url": "https://x.com/LykkeTrading/status/2103143567833383003",
+          "views": 296,
+          "likes": 9
+        },
+        {
+          "text": "Who is accountable for the first 2 agents @tread_fi ? Let them get the @Concordium badge by registering them.\n\nThe AI agents people trust are the ones with a verified human behind them. Concordium gives your agent that identity\n\nhttps://t.co/fEVasn8Lu4",
+          "id": "2123508985550569890",
+          "url": "https://x.com/LykkeTrading/status/2123508985550569890",
+          "views": 276,
+          "likes": 10
+        },
+        {
+          "text": "What is the bull case for @tread_fi and how can they attract more users? @OG_Branxi @davidyjeong ?",
+          "id": "2124072021793636725",
+          "url": "https://x.com/LykkeTrading/status/2124072021793636725",
+          "views": 262,
+          "likes": 8
+        },
+        {
+          "text": "Who knows how many ethereum:0x31eea0edeb85b0cb65c1400bd2f4e487fd61b537 you need for discount?\n\n@tread_fi @treadfoundation @sportytechworld #Tread",
+          "id": "2122328193189253476",
+          "url": "https://x.com/LykkeTrading/status/2122328193189253476",
+          "views": 245,
+          "likes": 5
+        }
+      ]
+    },
+    {
       "id": "1823366746121850880",
       "name": "jun.rise",
       "handle": "lsdjun",
@@ -9466,58 +9518,6 @@
           "url": "https://x.com/v0xsel/status/2023048504856449327",
           "views": 283,
           "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "1091354242345062405",
-      "name": "LTP",
-      "handle": "LykkeTrading",
-      "followers": 759,
-      "avatar": "https://pbs.twimg.com/profile_images/1334243317886889984/T9fVUd_t_normal.jpg",
-      "views": 5685,
-      "likes": 132,
-      "posts": 61,
-      "mentions": 61,
-      "cashtag": 2,
-      "keyword": 1,
-      "firstPost": "Thu Sep 17 13:27:30 +0000 2026",
-      "lastPost": "Tue Dec 15 11:03:41 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Is this really ethereum:0x31eea0edeb85b0cb65c1400bd2f4e487fd61b537 from @tread_fi @treadfoundation with CEO @davidyjeong ?\n\nPlease confirm @UBC_Conference",
-          "id": "2123001727737577932",
-          "url": "https://x.com/LykkeTrading/status/2123001727737577932",
-          "views": 519,
-          "likes": 7
-        },
-        {
-          "text": "OMG @hikarypool7 @sportytechworld @OG_Branxi check this.\n\nAll we need now @krakenpro is becoming a supported exchange on @tread_fi for api spot and prep futures trading.\n\nethereum:0x31eea0edeb85b0cb65c1400bd2f4e487fd61b537",
-          "id": "2103143567833383003",
-          "url": "https://x.com/LykkeTrading/status/2103143567833383003",
-          "views": 296,
-          "likes": 9
-        },
-        {
-          "text": "Who is accountable for the first 2 agents @tread_fi ? Let them get the @Concordium badge by registering them.\n\nThe AI agents people trust are the ones with a verified human behind them. Concordium gives your agent that identity\n\nhttps://t.co/fEVasn8Lu4",
-          "id": "2123508985550569890",
-          "url": "https://x.com/LykkeTrading/status/2123508985550569890",
-          "views": 276,
-          "likes": 10
-        },
-        {
-          "text": "What is the bull case for @tread_fi and how can they attract more users? @OG_Branxi @davidyjeong ?",
-          "id": "2124072021793636725",
-          "url": "https://x.com/LykkeTrading/status/2124072021793636725",
-          "views": 262,
-          "likes": 8
-        },
-        {
-          "text": "Who knows how many ethereum:0x31eea0edeb85b0cb65c1400bd2f4e487fd61b537 you need for discount?\n\n@tread_fi @treadfoundation @sportytechworld #Tread",
-          "id": "2122328193189253476",
-          "url": "https://x.com/LykkeTrading/status/2122328193189253476",
-          "views": 245,
-          "likes": 5
         }
       ]
     },
@@ -20969,6 +20969,58 @@
       ]
     },
     {
+      "id": "1401492786298376193",
+      "name": "DiNero",
+      "handle": "cryptodinero_",
+      "followers": 566,
+      "avatar": "https://pbs.twimg.com/profile_images/1671393214501199873/QgnOprRA_normal.jpg",
+      "views": 1692,
+      "likes": 24,
+      "posts": 33,
+      "mentions": 33,
+      "cashtag": 0,
+      "keyword": 1,
+      "firstPost": "Sun Nov 16 19:41:04 +0000 2025",
+      "lastPost": "Tue Dec 15 13:04:49 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@OG_Branxi @tread_fi i'm just wondering why on eth",
+          "id": "2072015469154812012",
+          "url": "https://x.com/cryptodinero_/status/2072015469154812012",
+          "views": 145,
+          "likes": 1
+        },
+        {
+          "text": "@tread_fi 👀",
+          "id": "2057072155309879772",
+          "url": "https://x.com/cryptodinero_/status/2057072155309879772",
+          "views": 127,
+          "likes": 0
+        },
+        {
+          "text": "@vividhl @tread_fi a nice S3 stimmy would be lovely rn",
+          "id": "1990143100891566250",
+          "url": "https://x.com/cryptodinero_/status/1990143100891566250",
+          "views": 108,
+          "likes": 1
+        },
+        {
+          "text": "@tread_fi https://t.co/KQjntHRluk",
+          "id": "2083057594319376520",
+          "url": "https://x.com/cryptodinero_/status/2083057594319376520",
+          "views": 98,
+          "likes": 0
+        },
+        {
+          "text": "@tread_fi https://t.co/WMYGcG7DXQ",
+          "id": "2049360754801889509",
+          "url": "https://x.com/cryptodinero_/status/2049360754801889509",
+          "views": 88,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "2038275142200049664",
       "name": "Ales Cadez",
       "handle": "ales_cadez",
@@ -21436,58 +21488,6 @@
           "url": "https://x.com/Fomo__in/status/1812685570742849537",
           "views": 1660,
           "likes": 6
-        }
-      ]
-    },
-    {
-      "id": "1401492786298376193",
-      "name": "DiNero",
-      "handle": "cryptodinero_",
-      "followers": 566,
-      "avatar": "https://pbs.twimg.com/profile_images/1671393214501199873/QgnOprRA_normal.jpg",
-      "views": 1651,
-      "likes": 23,
-      "posts": 32,
-      "mentions": 32,
-      "cashtag": 0,
-      "keyword": 1,
-      "firstPost": "Sun Nov 16 19:41:04 +0000 2025",
-      "lastPost": "Tue Dec 15 13:04:49 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@OG_Branxi @tread_fi i'm just wondering why on eth",
-          "id": "2072015469154812012",
-          "url": "https://x.com/cryptodinero_/status/2072015469154812012",
-          "views": 145,
-          "likes": 1
-        },
-        {
-          "text": "@tread_fi 👀",
-          "id": "2057072155309879772",
-          "url": "https://x.com/cryptodinero_/status/2057072155309879772",
-          "views": 127,
-          "likes": 0
-        },
-        {
-          "text": "@vividhl @tread_fi a nice S3 stimmy would be lovely rn",
-          "id": "1990143100891566250",
-          "url": "https://x.com/cryptodinero_/status/1990143100891566250",
-          "views": 108,
-          "likes": 1
-        },
-        {
-          "text": "@tread_fi https://t.co/KQjntHRluk",
-          "id": "2083057594319376520",
-          "url": "https://x.com/cryptodinero_/status/2083057594319376520",
-          "views": 98,
-          "likes": 0
-        },
-        {
-          "text": "@tread_fi https://t.co/WMYGcG7DXQ",
-          "id": "2049360754801889509",
-          "url": "https://x.com/cryptodinero_/status/2049360754801889509",
-          "views": 88,
-          "likes": 0
         }
       ]
     },
@@ -34187,6 +34187,58 @@
       ]
     },
     {
+      "id": "1490800981264764930",
+      "name": "C-l 🏰🍐",
+      "handle": "ClBlockchain",
+      "followers": 4086,
+      "avatar": "https://pbs.twimg.com/profile_images/1663013420248059905/0VGaJWID_normal.png",
+      "views": 854,
+      "likes": 20,
+      "posts": 10,
+      "mentions": 10,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Sat Dec 13 13:37:42 +0000 2025",
+      "lastPost": "Tue Dec 15 13:16:45 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Its the perp summer \n\nand the only token you want to buy spot should be perp related \n\n$HYPE $LIT $PEAR \n\n&amp; @tread_fi &amp; @extendedapp token once they live",
+          "id": "2063167458371150114",
+          "url": "https://x.com/ClBlockchain/status/2063167458371150114",
+          "views": 470,
+          "likes": 14
+        },
+        {
+          "text": "@0xasrequired @tread_fi Bro its excellent, keep going",
+          "id": "2132816348195787156",
+          "url": "https://x.com/ClBlockchain/status/2132816348195787156",
+          "views": 71,
+          "likes": 2
+        },
+        {
+          "text": "@whitey_hype @tread_fi @extendedapp those are weak post i dont want neutrafi post around",
+          "id": "2063169528541110467",
+          "url": "https://x.com/ClBlockchain/status/2063169528541110467",
+          "views": 57,
+          "likes": 0
+        },
+        {
+          "text": "@ventuals @tread_fi https://t.co/SxaM06pjL9",
+          "id": "2017313890107814147",
+          "url": "https://x.com/ClBlockchain/status/2017313890107814147",
+          "views": 54,
+          "likes": 0
+        },
+        {
+          "text": "@RaizeThatQ @tread_fi As requiered",
+          "id": "2010070268748935567",
+          "url": "https://x.com/ClBlockchain/status/2010070268748935567",
+          "views": 53,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "2490936158",
       "name": "NHK",
       "handle": "langtusg0308",
@@ -34792,58 +34844,6 @@
           "url": "https://x.com/el_bouncer/status/2100577614423322724",
           "views": 76,
           "likes": 2
-        }
-      ]
-    },
-    {
-      "id": "1490800981264764930",
-      "name": "C-l 🏰🍐",
-      "handle": "ClBlockchain",
-      "followers": 4084,
-      "avatar": "https://pbs.twimg.com/profile_images/1663013420248059905/0VGaJWID_normal.png",
-      "views": 837,
-      "likes": 19,
-      "posts": 9,
-      "mentions": 9,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Sat Dec 13 13:37:42 +0000 2025",
-      "lastPost": "Tue Dec 15 13:16:45 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Its the perp summer \n\nand the only token you want to buy spot should be perp related \n\n$HYPE $LIT $PEAR \n\n&amp; @tread_fi &amp; @extendedapp token once they live",
-          "id": "2063167458371150114",
-          "url": "https://x.com/ClBlockchain/status/2063167458371150114",
-          "views": 470,
-          "likes": 14
-        },
-        {
-          "text": "@0xasrequired @tread_fi Bro its excellent, keep going",
-          "id": "2132816348195787156",
-          "url": "https://x.com/ClBlockchain/status/2132816348195787156",
-          "views": 71,
-          "likes": 2
-        },
-        {
-          "text": "@whitey_hype @tread_fi @extendedapp those are weak post i dont want neutrafi post around",
-          "id": "2063169528541110467",
-          "url": "https://x.com/ClBlockchain/status/2063169528541110467",
-          "views": 57,
-          "likes": 0
-        },
-        {
-          "text": "@ventuals @tread_fi https://t.co/SxaM06pjL9",
-          "id": "2017313890107814147",
-          "url": "https://x.com/ClBlockchain/status/2017313890107814147",
-          "views": 54,
-          "likes": 0
-        },
-        {
-          "text": "@RaizeThatQ @tread_fi As requiered",
-          "id": "2010070268748935567",
-          "url": "https://x.com/ClBlockchain/status/2010070268748935567",
-          "views": 53,
-          "likes": 0
         }
       ]
     },
