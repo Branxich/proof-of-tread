@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-16T16:52:28.036Z",
+  "updatedAt": "2026-12-17T12:38:51.216Z",
   "totals": {
-    "views": 12067364,
-    "likes": 130643,
-    "posts": 38184,
-    "users": 8332
+    "views": 12072555,
+    "likes": 130756,
+    "posts": 38199,
+    "users": 8333
   },
   "users": [
     {
@@ -115,16 +115,16 @@
       "id": "345918982",
       "name": "noorucn",
       "handle": "sportytechworld",
-      "followers": 1434,
+      "followers": 1435,
       "avatar": "https://pbs.twimg.com/profile_images/1944017942913630208/jdnYG3xs_normal.jpg",
-      "views": 645163,
-      "likes": 9369,
-      "posts": 1105,
-      "mentions": 1105,
-      "cashtag": 22,
+      "views": 646528,
+      "likes": 9403,
+      "posts": 1107,
+      "mentions": 1107,
+      "cashtag": 23,
       "keyword": 86,
       "firstPost": "Thu Oct 09 09:51:27 +0000 2025",
-      "lastPost": "Tue Dec 15 12:26:25 +0000 2026",
+      "lastPost": "Wed Dec 16 09:23:54 +0000 2026",
       "topPosts": [
         {
           "text": "Everyone asks me if you can MM profitably on @tread_fi. This guy did $70-80M in volume over 2 weeks—profitably. Team of 5, he's a quant and one of the top market makers on @HyperliquidX. I've been picking his brain for days and been constantly talking  with him about how we can educate people to tread profitably.\n\nHere's how he does it.",
@@ -375,16 +375,16 @@
       "id": "1636143713058533376",
       "name": "DYJ",
       "handle": "davidyjeong",
-      "followers": 6202,
+      "followers": 6258,
       "avatar": "https://pbs.twimg.com/profile_images/2042795267892854784/Hjnfo7wc_normal.jpg",
-      "views": 284227,
-      "likes": 3510,
-      "posts": 267,
-      "mentions": 267,
+      "views": 286755,
+      "likes": 3569,
+      "posts": 268,
+      "mentions": 268,
       "cashtag": 0,
       "keyword": 1,
       "firstPost": "Tue Feb 04 03:58:13 +0000 2025",
-      "lastPost": "Sun Dec 06 18:00:25 +0000 2026",
+      "lastPost": "Wed Dec 16 05:52:15 +0000 2026",
       "topPosts": [
         {
           "text": "since @tread_fi has become a major part of the perp DEX farming meta overnight, here are my thoughts my thoughts on airdrop farming (serious 🧵)",
@@ -892,6 +892,58 @@
       ]
     },
     {
+      "id": "1438316504253091848",
+      "name": "AlphaWolf",
+      "handle": "AlphaWolfPRMR",
+      "followers": 6470,
+      "avatar": "https://pbs.twimg.com/profile_images/1977697903775744000/BkyRpblG_normal.jpg",
+      "views": 94017,
+      "likes": 1685,
+      "posts": 566,
+      "mentions": 566,
+      "cashtag": 4,
+      "keyword": 27,
+      "firstPost": "Mon Dec 01 16:55:23 +0000 2025",
+      "lastPost": "Wed Dec 16 11:31:13 +0000 2026",
+      "topPosts": [
+        {
+          "text": "everybody wants to say we're getting a $HYPE S3 airdrop announcement next week\n\nhere's the two most Hyperliquid aligned projects you can farm imo:\n\n1) @tread_fi \n\n> farm HIP-3 market volume very easily/cheap\n> qualify for Kinetiq + tradexyz/Unit airdrops\n> farm TreadFi points + airdrop (CONFIRMED)\n> earn free money from The Consortium for bribes\n\n2) @prjx_hl \n\n> top app on HyperEVM\n> Bobby and Lambo are chads\n> not sure if an airdrop is confirmed, but points have been going for a while\n> farm Project X + Kinetiq Points with kHYPE\n\nif I was just starting out on Hyperliquid or HyperEVM, THIS is where I would start.\n\nscroll down and start from the links below 🤝",
+          "id": "2022494605267059072",
+          "url": "https://x.com/AlphaWolfPRMR/status/2022494605267059072",
+          "views": 7605,
+          "likes": 68
+        },
+        {
+          "text": "the higher $HYPE goes the better our perp dex points are looking\n\n@ondoperps: $1.50 - $2\n@variational_io: $50 - $70\n@nadoHQ: $4 - $6\n@extendedapp: $5 - $8\n@tread_fi: $6 - $9\n@tradexyz: infinity??\n\nimagine the prices when Hyperliquid goes to $800",
+          "id": "2066907283783586211",
+          "url": "https://x.com/AlphaWolfPRMR/status/2066907283783586211",
+          "views": 1486,
+          "likes": 25
+        },
+        {
+          "text": "testing the waters with the new @risextrade x @tread_fi integration\n\nwas lucky to get early access to RiseX and it's been quite smooth so far\n\ntread heavily https://t.co/HaY18ibFzB",
+          "id": "2048725344383881297",
+          "url": "https://x.com/AlphaWolfPRMR/status/2048725344383881297",
+          "views": 1478,
+          "likes": 11
+        },
+        {
+          "text": "bold predictions before the end of 2026 \n\n> the Clarity Act passes with ease\n> Coinbase enables Hyperliquid builder codes\n> $150 for $HYPE \n> Coinbase integrates @tread_fi and agentic trading becomes available to all users\n> @variational_io TGEs and points are only worth $20-25 \n\nI don't make the rules",
+          "id": "2095817162279502148",
+          "url": "https://x.com/AlphaWolfPRMR/status/2095817162279502148",
+          "views": 1446,
+          "likes": 37
+        },
+        {
+          "text": "been wearing the @tread_fi badge for 6+ months now\n\nthe Aura has 10x",
+          "id": "2100906010823057460",
+          "url": "https://x.com/AlphaWolfPRMR/status/2100906010823057460",
+          "views": 1443,
+          "likes": 43
+        }
+      ]
+    },
+    {
       "id": "1903447624910598144",
       "name": "0xWilko",
       "handle": "HyperliquidEco",
@@ -940,58 +992,6 @@
           "url": "https://x.com/HyperliquidEco/status/2097573484029247762",
           "views": 3000,
           "likes": 73
-        }
-      ]
-    },
-    {
-      "id": "1438316504253091848",
-      "name": "AlphaWolf",
-      "handle": "AlphaWolfPRMR",
-      "followers": 6478,
-      "avatar": "https://pbs.twimg.com/profile_images/1977697903775744000/BkyRpblG_normal.jpg",
-      "views": 93604,
-      "likes": 1672,
-      "posts": 564,
-      "mentions": 564,
-      "cashtag": 4,
-      "keyword": 27,
-      "firstPost": "Mon Dec 01 16:55:23 +0000 2025",
-      "lastPost": "Fri Dec 11 14:33:42 +0000 2026",
-      "topPosts": [
-        {
-          "text": "everybody wants to say we're getting a $HYPE S3 airdrop announcement next week\n\nhere's the two most Hyperliquid aligned projects you can farm imo:\n\n1) @tread_fi \n\n> farm HIP-3 market volume very easily/cheap\n> qualify for Kinetiq + tradexyz/Unit airdrops\n> farm TreadFi points + airdrop (CONFIRMED)\n> earn free money from The Consortium for bribes\n\n2) @prjx_hl \n\n> top app on HyperEVM\n> Bobby and Lambo are chads\n> not sure if an airdrop is confirmed, but points have been going for a while\n> farm Project X + Kinetiq Points with kHYPE\n\nif I was just starting out on Hyperliquid or HyperEVM, THIS is where I would start.\n\nscroll down and start from the links below 🤝",
-          "id": "2022494605267059072",
-          "url": "https://x.com/AlphaWolfPRMR/status/2022494605267059072",
-          "views": 7605,
-          "likes": 68
-        },
-        {
-          "text": "the higher $HYPE goes the better our perp dex points are looking\n\n@ondoperps: $1.50 - $2\n@variational_io: $50 - $70\n@nadoHQ: $4 - $6\n@extendedapp: $5 - $8\n@tread_fi: $6 - $9\n@tradexyz: infinity??\n\nimagine the prices when Hyperliquid goes to $800",
-          "id": "2066907283783586211",
-          "url": "https://x.com/AlphaWolfPRMR/status/2066907283783586211",
-          "views": 1486,
-          "likes": 25
-        },
-        {
-          "text": "testing the waters with the new @risextrade x @tread_fi integration\n\nwas lucky to get early access to RiseX and it's been quite smooth so far\n\ntread heavily https://t.co/HaY18ibFzB",
-          "id": "2048725344383881297",
-          "url": "https://x.com/AlphaWolfPRMR/status/2048725344383881297",
-          "views": 1478,
-          "likes": 11
-        },
-        {
-          "text": "bold predictions before the end of 2026 \n\n> the Clarity Act passes with ease\n> Coinbase enables Hyperliquid builder codes\n> $150 for $HYPE \n> Coinbase integrates @tread_fi and agentic trading becomes available to all users\n> @variational_io TGEs and points are only worth $20-25 \n\nI don't make the rules",
-          "id": "2095817162279502148",
-          "url": "https://x.com/AlphaWolfPRMR/status/2095817162279502148",
-          "views": 1446,
-          "likes": 37
-        },
-        {
-          "text": "been wearing the @tread_fi badge for 6+ months now\n\nthe Aura has 10x",
-          "id": "2100906010823057460",
-          "url": "https://x.com/AlphaWolfPRMR/status/2100906010823057460",
-          "views": 1443,
-          "likes": 43
         }
       ]
     },
@@ -5482,16 +5482,16 @@
       "id": "1791806330317008896",
       "name": "Anastasis Delta",
       "handle": "Anastasis_Delta",
-      "followers": 2298,
-      "avatar": "https://pbs.twimg.com/profile_images/2083515492203892736/ACrlKr8B_normal.jpg",
-      "views": 12145,
-      "likes": 225,
-      "posts": 101,
-      "mentions": 101,
+      "followers": 2314,
+      "avatar": "https://pbs.twimg.com/profile_images/2127872218965106688/1rnw3PS2_normal.jpg",
+      "views": 12190,
+      "likes": 226,
+      "posts": 102,
+      "mentions": 102,
       "cashtag": 1,
       "keyword": 23,
       "firstPost": "Wed Jan 07 22:40:49 +0000 2026",
-      "lastPost": "Thu Oct 01 08:30:28 +0000 2026",
+      "lastPost": "Wed Dec 16 10:24:44 +0000 2026",
       "topPosts": [
         {
           "text": "Two simple tools turning @tread_fi from \"this looks complicated\" into \"ok this is actually easy to run\" in a few clicks.\n\nMarketScan:\nScan each DEX and see for every pair, stability, OI/BBO, volume and an overall status (calm → good to trade)\n\nRankings:\nScan which settings are currently working best per DEX, instead of guessing configs from scratch.\n\nIf you're new:\n\n1. Watch my 2-min setup video below\n2. Pick a DEX + a calm/steady pair from the dashboard\n3. Grab the top settings from Rankings and tweak margin to your liking.",
@@ -5652,6 +5652,58 @@
       ]
     },
     {
+      "id": "468373926",
+      "name": "Sarcastinator.hl",
+      "handle": "Not_A_De_Gen",
+      "followers": 887,
+      "avatar": "https://pbs.twimg.com/profile_images/2011082802025152512/MOzD-68e_normal.jpg",
+      "views": 11640,
+      "likes": 164,
+      "posts": 125,
+      "mentions": 125,
+      "cashtag": 5,
+      "keyword": 2,
+      "firstPost": "Sat Nov 01 15:58:21 +0000 2025",
+      "lastPost": "Wed Dec 16 06:01:17 +0000 2026",
+      "topPosts": [
+        {
+          "text": "we got a @tread_fi @Dune dashboard before $TREAD TGE...\n\ni mean, it had to be right...\n\non september 12, i published a post explaining why i thought $TREAD could clear a $100m fdv at launch...\n\nhttps://t.co/U8tKWcIDFT \n\ni had spent a fair amount of time on it. i went through the token structure, the fixed supply, the lack of a private sale, the future TIPs and the amount of trading activity tread had already handled before a token existed...\n\nfor the revenue part, i used the public defillama adapter because it was the only clean number i could find...\n\nit showed roughly $74.3k in builder fees over 30 days, so i annualised it to around $891k and used that as the current revenue run rate...\n\nthe post did well, but I got the revenue part completely wrong...\n\n@sportytechworld replied that tread was probably making much more once enterprise plans and institutional clients were included...\n\n@dhruv_sniper pointed out that my number also missed activity from ondo, risex, nado and other integrated venues...\n\nwhat bothered me was not the correction. it was that the number looked precise enough to be trusted, even though it described only one visible slice of the business...\n\ni had spent the post being very careful about fdv and circulating supply, then used one public adapter as a proxy for a business that has several products, private institutional contracts and routing across exchanges that expose completely different amounts of data...\n\ni was trying to value tread as if it were a dex with one fee switch and one set of contracts, which it is not...\n\ntread is an execution layer sitting across cexs, perp dexes, spot venues and now prediction markets...\n\nthat is partly why the business is interesting, but it also makes the business very difficult to measure from the outside...\n\nafter that, folks started sending me the tools they had build...\n\n@og_branxi shared tread’s own public mmbot dashboard at https://t.co/bKvC6t9o0C \n\n@dhruv_sniper sent me the treadfi stats app built by @sportytechworld at https://t.co/61hGn4vNLP\n\nboth were extremely and much better data-points that i should have incorporated in my post, my being dumb me, i missed them...\n\nthe tread page had detailed mmbot execution data. sporty’s app put exchange volume in one place and applied fee assumptions to some of the venues. defillama had another view of volume and builder revenue...\n\ntread itself said it had processed more than $100b since inception...\n\ni spent the next few days opening all of them beside each other and trying to make the numbers reconcile...\n\nthey could not, because they were not measuring the same thing...\n\nthe mmbot data was not the same as total orders routed through tread...\n\nthe public revenue adapter was not the same as total company revenue...\n\nthe $100b lifetime number included a period and parts of the business that the newer public feeds did not cover...\n\neven the word “volume” changed meaning depending on whether i was looking at submitted orders, completed pairs, individual fills or notional reported by a venue...\n\nthat is what prompted me to build an extensive covered dune-dashboard for tread...\n\ni did not want another page with a large number at the top. i wanted one place where i could see what tread was doing, which source produced each number and how much of it could actually be checked independently...\n\nthe first version is now live on dune...\n\nthe public oms feed starts on october 1, 2025 and currently contains around $29.4b of routed volume across 24 venues through september 15...\n\njust under $1b was routed over the latest 30 days and the 7 day average is around $52m per day...\n\nthis is only the reproducible public series...\n\nit does not disprove tread’s $100b lifetime figure and it should not be presented as the same figure...\n\nhyperliquid is still the largest part of the visible flow...\n\nthe dashboard also separates oms routing from mmbot execution...\n\nthe oms section answers where orders are being routed. it shows daily volume, the 7 day average, venue share and how that share changes over time...\n\nthe mmbot section answers a different question...\n\nit shows how the public bot strategies have performed by strategy, venue and asset type, including fees, gross and net pnl, win rate, order outcomes and net cost per $1m...\n\ni could have added the two volumes together and made tread look larger...\n\ni did not because the endpoints use different order and completion conventions and the resulting number would have no honest meaning...\n\nprediction markets are treated separately for the same reason...\n\nthe dashboard shows the flow that tread’s public telemetry attributes to @Polymarket  and @Kalshi \n\nit does not call that total protocol volume and it does not mix binary contracts with perp notional to create a bigger headline...\n\nthe next layer is independent venue data...\n\nhyperliquid includes the builder address in every fill, which means tread volume and builder fees can be rebuilt trade by trade without trusting tread’s aggregate...\n\nthat audit is written, but it is not live on the dashboard yet...\n\nthis becomes much harder everywhere else...\n\n@extendedapp keeps its builder dashboard behind authentication...\n\n@pacifica_fi publicly identifies tread as treadfi, but the historical endpoint is not returning attributable trades...\n\n@nadoHQ carries a builder id inside its order data, but i have not found a definitive public id for tread...\n\ncex routing cannot be attributed publicly because the orders move through private exchange accounts...\n\nthe revenue view is still missing too...\n\nthis is intentional for now...\n\ni can calculate builder fees where the fee and builder identifier are public...\n\ni cannot see enterprise subscriptions, private commercial terms, rebates, referral payouts, costs or net company revenue...\n\nmultiplying every venue’s reported volume by an assumed 2 bps would give me a clean chart and another wrong answer...\n\ni have already done that once. i am not putting it on dune until the methodology is better...\n\nthe dashboard also needs automatic refreshes. the public feed is through september 15 while the current dune upload stops on september 11...\n\nthe hyperliquid audit needs to be added. venue identifiers need to be found and every fee change needs a date, because some venues launched without builder fees and added them later...\n\nso this is still a lot unfinished...\n\ni am sharing it anyway because this is the dashboard i wish i had before writing the first post...\n\n$TREAD genesis is scheduled for 1pm utc today...\n\nin a few hours the timeline will be full of screenshots of the first candle and people will use the price to decide whether the business is good...\n\ni wanted this out before that happened...\n\nif you have spent more time inside tread than i have, check the dashboard and tell me where it is wrong...\n\ni am especially looking for public builder ids, historical fee schedules, missing venues and better ways to reconcile the oms feed with venue data...\n\nplease send the source with the correction...\n\ni want to make the number defensible, not merely bullish...\n\nthe dashboard's here: \nhttps://t.co/edjMvwwqDh",
+          "id": "2100158335047655586",
+          "url": "https://x.com/Not_A_De_Gen/status/2100158335047655586",
+          "views": 1508,
+          "likes": 15
+        },
+        {
+          "text": "ok so after the massive success of @tread_fi i think the space is gonna blow-out and gonna grow out in parallel with perp-dexes...\n\nwith only a handful of high-value perp-dexes currently being farmed by the ct, all mm-terminals are gonna fight and build on the same, which is only gonna be good for us farmers...\n\ni've been testing out this new terminal @vesper_mm cause they got all the key perp-dexes that i am farming right now...\n\ni was particularly drawn to their new strategy called Flux for @risextrade alongside a two-week trading competition. Flux can run XAU, QQQ and SPY together, though i started with XAU first because i wanted to see the execution before adding more moving parts...\n\nmy initial session returned this:\n> roughly $2.4k routed\n> 35 round trips\n> 70+ fills\n> $0.18 session fees\n> $0.36 all-time fees\n> +$5.8k CPM shown by vesper\n\nthe CPM figure is an execution metric from the session ledger, not my realised RISEx account PnL. i am keeping actual return claims out until the run is done and the venue balance has fully settled...\n\nstill, the early read is pretty good...\n\nflux is built around a very particular kind of market making. entries and ordinary exits are post-only. it does not try to force a fill whenever the market moves. if one side of the book becomes thin or volatility starts becoming stupid, it pauses that side rather than continuing to stack inventory into bad conditions...\n\na forced taker close only comes into play at the stop i set...\n\nthat is pretty much what i want from a strategy running in these RWA books. it should be making the spread when conditions allow it, and be comfortable doing nothing when the book starts looking like it wants to donate your margin to someone else...\n\nthe other part i liked is that they have made the ugly operational bits visible. RISEx has a toxic-hours guard around 13:00–16:00 UTC; their recorded fills showed roughly +98 CPM more cost in that period, so Flux stops building fresh exposure there while working any existing position down...\n\nthe strategy is not pretending that every hour produces the same fills, or that more volume automatically means better market making...\n\nRISEx fees are 50% lower through september 25, which helps the current run and should be stated plainly. that is also why i will keep this running through the Flux Cup rather than turn a few thousand dollars of flow into a victory lap...\n\ni want to see how the CPM behaves once:\n> fee conditions normalize\n> XAU gets a proper volatility session\n> the strategy has more routed volume behind it\n> the guardrails actually have to intervene\n> and i add the QQQ/SPY legs instead of relying on one market\n\nbut so far, vesper is giving me what most market-making terminals avoid showing: the fills, fee drag, round trips and execution output in the same place...\n\nthat is enough for me to keep routing the RISEx and Arcus accounts through it for now...\n\nPS: the points are live as well...",
+          "id": "2102301643165639119",
+          "url": "https://x.com/Not_A_De_Gen/status/2102301643165639119",
+          "views": 894,
+          "likes": 3
+        },
+        {
+          "text": "i think at this point @tread_fi agent marketplace will be the end of all agentic protocols...\n\nadmittedly getting ahead of myself, but i tested @0xasrequired’s agent on tread with a fairly specific job: read my Ondo execution history and find which configurations were costing me too much per million traded...\n\nit reviewed 37 completed runs. my historical blended cost was roughly $419/M. it selected a CRCL reverse-grid configuration that had previously managed around $58/M, against my requested $100/M ceiling...\n\ni’ve spent enough time changing bot settings and then paying to find out they were worse, so I asked it to fix my previous runs and a deploy a very specific targeted run to hit my ceiling for notional volume and cpm, which honestly i have tried doing earlier and is a pain in the ass...\n\nit's been only a few hours into testing, but it looks promising already...\n\nrealized-only cost currently sits around $567/M. include the open inventory’s unrealized gain and it moves to roughly −$453/M. negative here means the marked trading gains exceed the reported fees...\n\nquite a difference, and it depends on a long position that is still open. closing costs and the next price move can change that number, so i’m waiting for the inventory to flatten before claiming it cleared the budget...\n\nit has also executed 85% beyond the requested volume target and remains active. i want to understand exactly how the target is implemented, when it stops opening exposure and whether the cost ceiling actually triggers an exit...\n\nthe larger follow-on run hasn’t launched. that decision is waiting on the final realized result...\n\nbut i am impressed with what i see already...\n\nthis is already my third or fourth agent test on tread, i think i'm lining this rabbit hole and now that i so deep down, a proper marketplace suggestions shortlist should come out, picking my favs...\n\ni’ll share the ones i’d actually keep using across different markets, protocols, setup requirements and trading styles. along with the interventions they needed and the constraints they failed to respect, where that happened...\n\ni’m increasingly interested in this marketplace because these are workflows we can actually test against our own execution records. a historical $58/M looks good enough to investigate. whether it survives live trading is what earns it a place on that list...",
+          "id": "2096877896766013562",
+          "url": "https://x.com/Not_A_De_Gen/status/2096877896766013562",
+          "views": 872,
+          "likes": 16
+        },
+        {
+          "text": "@tread_fi much needed mechanism to create a supply-demand for $TREAD",
+          "id": "2098991583811268739",
+          "url": "https://x.com/Not_A_De_Gen/status/2098991583811268739",
+          "views": 579,
+          "likes": 2
+        },
+        {
+          "text": "guess, we are farming the next mm-terminal after @tread_fi \n\nlooks like they are going hard to better the strategies for the next best perp-dexes like @arcus_xyz and @risextrade \n\ntesting em out only for now, will share thoughts soon...\n\nfolks, it is mm-terminal szn... https://t.co/cqg80OxHhG",
+          "id": "2101600862355505493",
+          "url": "https://x.com/Not_A_De_Gen/status/2101600862355505493",
+          "views": 446,
+          "likes": 9
+        }
+      ]
+    },
+    {
       "id": "1734889279879569408",
       "name": "RohitZ",
       "handle": "0xRohitz",
@@ -5700,58 +5752,6 @@
           "url": "https://x.com/0xRohitz/status/2013116163430211933",
           "views": 68,
           "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "468373926",
-      "name": "Sarcastinator.hl",
-      "handle": "Not_A_De_Gen",
-      "followers": 868,
-      "avatar": "https://pbs.twimg.com/profile_images/2011082802025152512/MOzD-68e_normal.jpg",
-      "views": 11456,
-      "likes": 161,
-      "posts": 122,
-      "mentions": 122,
-      "cashtag": 5,
-      "keyword": 1,
-      "firstPost": "Sat Nov 01 15:58:21 +0000 2025",
-      "lastPost": "Mon Dec 07 13:15:13 +0000 2026",
-      "topPosts": [
-        {
-          "text": "we got a @tread_fi @Dune dashboard before $TREAD TGE...\n\ni mean, it had to be right...\n\non september 12, i published a post explaining why i thought $TREAD could clear a $100m fdv at launch...\n\nhttps://t.co/U8tKWcIDFT \n\ni had spent a fair amount of time on it. i went through the token structure, the fixed supply, the lack of a private sale, the future TIPs and the amount of trading activity tread had already handled before a token existed...\n\nfor the revenue part, i used the public defillama adapter because it was the only clean number i could find...\n\nit showed roughly $74.3k in builder fees over 30 days, so i annualised it to around $891k and used that as the current revenue run rate...\n\nthe post did well, but I got the revenue part completely wrong...\n\n@sportytechworld replied that tread was probably making much more once enterprise plans and institutional clients were included...\n\n@dhruv_sniper pointed out that my number also missed activity from ondo, risex, nado and other integrated venues...\n\nwhat bothered me was not the correction. it was that the number looked precise enough to be trusted, even though it described only one visible slice of the business...\n\ni had spent the post being very careful about fdv and circulating supply, then used one public adapter as a proxy for a business that has several products, private institutional contracts and routing across exchanges that expose completely different amounts of data...\n\ni was trying to value tread as if it were a dex with one fee switch and one set of contracts, which it is not...\n\ntread is an execution layer sitting across cexs, perp dexes, spot venues and now prediction markets...\n\nthat is partly why the business is interesting, but it also makes the business very difficult to measure from the outside...\n\nafter that, folks started sending me the tools they had build...\n\n@og_branxi shared tread’s own public mmbot dashboard at https://t.co/bKvC6t9o0C \n\n@dhruv_sniper sent me the treadfi stats app built by @sportytechworld at https://t.co/61hGn4vNLP\n\nboth were extremely and much better data-points that i should have incorporated in my post, my being dumb me, i missed them...\n\nthe tread page had detailed mmbot execution data. sporty’s app put exchange volume in one place and applied fee assumptions to some of the venues. defillama had another view of volume and builder revenue...\n\ntread itself said it had processed more than $100b since inception...\n\ni spent the next few days opening all of them beside each other and trying to make the numbers reconcile...\n\nthey could not, because they were not measuring the same thing...\n\nthe mmbot data was not the same as total orders routed through tread...\n\nthe public revenue adapter was not the same as total company revenue...\n\nthe $100b lifetime number included a period and parts of the business that the newer public feeds did not cover...\n\neven the word “volume” changed meaning depending on whether i was looking at submitted orders, completed pairs, individual fills or notional reported by a venue...\n\nthat is what prompted me to build an extensive covered dune-dashboard for tread...\n\ni did not want another page with a large number at the top. i wanted one place where i could see what tread was doing, which source produced each number and how much of it could actually be checked independently...\n\nthe first version is now live on dune...\n\nthe public oms feed starts on october 1, 2025 and currently contains around $29.4b of routed volume across 24 venues through september 15...\n\njust under $1b was routed over the latest 30 days and the 7 day average is around $52m per day...\n\nthis is only the reproducible public series...\n\nit does not disprove tread’s $100b lifetime figure and it should not be presented as the same figure...\n\nhyperliquid is still the largest part of the visible flow...\n\nthe dashboard also separates oms routing from mmbot execution...\n\nthe oms section answers where orders are being routed. it shows daily volume, the 7 day average, venue share and how that share changes over time...\n\nthe mmbot section answers a different question...\n\nit shows how the public bot strategies have performed by strategy, venue and asset type, including fees, gross and net pnl, win rate, order outcomes and net cost per $1m...\n\ni could have added the two volumes together and made tread look larger...\n\ni did not because the endpoints use different order and completion conventions and the resulting number would have no honest meaning...\n\nprediction markets are treated separately for the same reason...\n\nthe dashboard shows the flow that tread’s public telemetry attributes to @Polymarket  and @Kalshi \n\nit does not call that total protocol volume and it does not mix binary contracts with perp notional to create a bigger headline...\n\nthe next layer is independent venue data...\n\nhyperliquid includes the builder address in every fill, which means tread volume and builder fees can be rebuilt trade by trade without trusting tread’s aggregate...\n\nthat audit is written, but it is not live on the dashboard yet...\n\nthis becomes much harder everywhere else...\n\n@extendedapp keeps its builder dashboard behind authentication...\n\n@pacifica_fi publicly identifies tread as treadfi, but the historical endpoint is not returning attributable trades...\n\n@nadoHQ carries a builder id inside its order data, but i have not found a definitive public id for tread...\n\ncex routing cannot be attributed publicly because the orders move through private exchange accounts...\n\nthe revenue view is still missing too...\n\nthis is intentional for now...\n\ni can calculate builder fees where the fee and builder identifier are public...\n\ni cannot see enterprise subscriptions, private commercial terms, rebates, referral payouts, costs or net company revenue...\n\nmultiplying every venue’s reported volume by an assumed 2 bps would give me a clean chart and another wrong answer...\n\ni have already done that once. i am not putting it on dune until the methodology is better...\n\nthe dashboard also needs automatic refreshes. the public feed is through september 15 while the current dune upload stops on september 11...\n\nthe hyperliquid audit needs to be added. venue identifiers need to be found and every fee change needs a date, because some venues launched without builder fees and added them later...\n\nso this is still a lot unfinished...\n\ni am sharing it anyway because this is the dashboard i wish i had before writing the first post...\n\n$TREAD genesis is scheduled for 1pm utc today...\n\nin a few hours the timeline will be full of screenshots of the first candle and people will use the price to decide whether the business is good...\n\ni wanted this out before that happened...\n\nif you have spent more time inside tread than i have, check the dashboard and tell me where it is wrong...\n\ni am especially looking for public builder ids, historical fee schedules, missing venues and better ways to reconcile the oms feed with venue data...\n\nplease send the source with the correction...\n\ni want to make the number defensible, not merely bullish...\n\nthe dashboard's here: \nhttps://t.co/edjMvwwqDh",
-          "id": "2100158335047655586",
-          "url": "https://x.com/Not_A_De_Gen/status/2100158335047655586",
-          "views": 1508,
-          "likes": 15
-        },
-        {
-          "text": "ok so after the massive success of @tread_fi i think the space is gonna blow-out and gonna grow out in parallel with perp-dexes...\n\nwith only a handful of high-value perp-dexes currently being farmed by the ct, all mm-terminals are gonna fight and build on the same, which is only gonna be good for us farmers...\n\ni've been testing out this new terminal @vesper_mm cause they got all the key perp-dexes that i am farming right now...\n\ni was particularly drawn to their new strategy called Flux for @risextrade alongside a two-week trading competition. Flux can run XAU, QQQ and SPY together, though i started with XAU first because i wanted to see the execution before adding more moving parts...\n\nmy initial session returned this:\n> roughly $2.4k routed\n> 35 round trips\n> 70+ fills\n> $0.18 session fees\n> $0.36 all-time fees\n> +$5.8k CPM shown by vesper\n\nthe CPM figure is an execution metric from the session ledger, not my realised RISEx account PnL. i am keeping actual return claims out until the run is done and the venue balance has fully settled...\n\nstill, the early read is pretty good...\n\nflux is built around a very particular kind of market making. entries and ordinary exits are post-only. it does not try to force a fill whenever the market moves. if one side of the book becomes thin or volatility starts becoming stupid, it pauses that side rather than continuing to stack inventory into bad conditions...\n\na forced taker close only comes into play at the stop i set...\n\nthat is pretty much what i want from a strategy running in these RWA books. it should be making the spread when conditions allow it, and be comfortable doing nothing when the book starts looking like it wants to donate your margin to someone else...\n\nthe other part i liked is that they have made the ugly operational bits visible. RISEx has a toxic-hours guard around 13:00–16:00 UTC; their recorded fills showed roughly +98 CPM more cost in that period, so Flux stops building fresh exposure there while working any existing position down...\n\nthe strategy is not pretending that every hour produces the same fills, or that more volume automatically means better market making...\n\nRISEx fees are 50% lower through september 25, which helps the current run and should be stated plainly. that is also why i will keep this running through the Flux Cup rather than turn a few thousand dollars of flow into a victory lap...\n\ni want to see how the CPM behaves once:\n> fee conditions normalize\n> XAU gets a proper volatility session\n> the strategy has more routed volume behind it\n> the guardrails actually have to intervene\n> and i add the QQQ/SPY legs instead of relying on one market\n\nbut so far, vesper is giving me what most market-making terminals avoid showing: the fills, fee drag, round trips and execution output in the same place...\n\nthat is enough for me to keep routing the RISEx and Arcus accounts through it for now...\n\nPS: the points are live as well...",
-          "id": "2102301643165639119",
-          "url": "https://x.com/Not_A_De_Gen/status/2102301643165639119",
-          "views": 894,
-          "likes": 3
-        },
-        {
-          "text": "i think at this point @tread_fi agent marketplace will be the end of all agentic protocols...\n\nadmittedly getting ahead of myself, but i tested @0xasrequired’s agent on tread with a fairly specific job: read my Ondo execution history and find which configurations were costing me too much per million traded...\n\nit reviewed 37 completed runs. my historical blended cost was roughly $419/M. it selected a CRCL reverse-grid configuration that had previously managed around $58/M, against my requested $100/M ceiling...\n\ni’ve spent enough time changing bot settings and then paying to find out they were worse, so I asked it to fix my previous runs and a deploy a very specific targeted run to hit my ceiling for notional volume and cpm, which honestly i have tried doing earlier and is a pain in the ass...\n\nit's been only a few hours into testing, but it looks promising already...\n\nrealized-only cost currently sits around $567/M. include the open inventory’s unrealized gain and it moves to roughly −$453/M. negative here means the marked trading gains exceed the reported fees...\n\nquite a difference, and it depends on a long position that is still open. closing costs and the next price move can change that number, so i’m waiting for the inventory to flatten before claiming it cleared the budget...\n\nit has also executed 85% beyond the requested volume target and remains active. i want to understand exactly how the target is implemented, when it stops opening exposure and whether the cost ceiling actually triggers an exit...\n\nthe larger follow-on run hasn’t launched. that decision is waiting on the final realized result...\n\nbut i am impressed with what i see already...\n\nthis is already my third or fourth agent test on tread, i think i'm lining this rabbit hole and now that i so deep down, a proper marketplace suggestions shortlist should come out, picking my favs...\n\ni’ll share the ones i’d actually keep using across different markets, protocols, setup requirements and trading styles. along with the interventions they needed and the constraints they failed to respect, where that happened...\n\ni’m increasingly interested in this marketplace because these are workflows we can actually test against our own execution records. a historical $58/M looks good enough to investigate. whether it survives live trading is what earns it a place on that list...",
-          "id": "2096877896766013562",
-          "url": "https://x.com/Not_A_De_Gen/status/2096877896766013562",
-          "views": 872,
-          "likes": 16
-        },
-        {
-          "text": "@tread_fi much needed mechanism to create a supply-demand for $TREAD",
-          "id": "2098991583811268739",
-          "url": "https://x.com/Not_A_De_Gen/status/2098991583811268739",
-          "views": 579,
-          "likes": 2
-        },
-        {
-          "text": "guess, we are farming the next mm-terminal after @tread_fi \n\nlooks like they are going hard to better the strategies for the next best perp-dexes like @arcus_xyz and @risextrade \n\ntesting em out only for now, will share thoughts soon...\n\nfolks, it is mm-terminal szn... https://t.co/cqg80OxHhG",
-          "id": "2101600862355505493",
-          "url": "https://x.com/Not_A_De_Gen/status/2101600862355505493",
-          "views": 446,
-          "likes": 9
         }
       ]
     },
@@ -24681,6 +24681,58 @@
       ]
     },
     {
+      "id": "1403591998918037504",
+      "name": "traumi ⛏️",
+      "handle": "zyalone_",
+      "followers": 117,
+      "avatar": "https://pbs.twimg.com/profile_images/1960474434419978240/ND1pz4xO_normal.jpg",
+      "views": 1356,
+      "likes": 19,
+      "posts": 17,
+      "mentions": 17,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Wed Jan 07 19:33:04 +0000 2026",
+      "lastPost": "Wed Dec 16 16:37:23 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Two months ago, it was difficult and required more knowledge, but iteration after iteration, trading via @tread_fi is becoming smoother and more profitable. Even on weekends. @nadoHQ https://t.co/Y87Xhk0eLX",
+          "id": "2022752527008092187",
+          "url": "https://x.com/zyalone_/status/2022752527008092187",
+          "views": 371,
+          "likes": 4
+        },
+        {
+          "text": "@tread_fi @Polymarket thank you, Sam. great introduction! I really like the mm bot and it’s fun to use. before that, I found it pretty tedious to manually generate volume without losing too much.",
+          "id": "2045219562535149662",
+          "url": "https://x.com/zyalone_/status/2045219562535149662",
+          "views": 188,
+          "likes": 0
+        },
+        {
+          "text": "@0xasrequired @tread_fi https://t.co/QdGQu5EVtD",
+          "id": "2053973441808679104",
+          "url": "https://x.com/zyalone_/status/2053973441808679104",
+          "views": 133,
+          "likes": 1
+        },
+        {
+          "text": "@tread_fi TGE pls. starving. https://t.co/wBYbTKFOR4",
+          "id": "2083147417625501980",
+          "url": "https://x.com/zyalone_/status/2083147417625501980",
+          "views": 125,
+          "likes": 1
+        },
+        {
+          "text": "@tread_fi @pacifica_fi @extendedapp @nadoHQ @OrderlyNetwork @KodiakFi @paradex @Polymarket @Aster_DEX @bitget @risextrade @ventuals @OG_Branxi @__GOOPY__ @sportytechworld @boldxbt can confirm. mods are always there to offer advice and help - usually very promptly.",
+          "id": "2040507724299919433",
+          "url": "https://x.com/zyalone_/status/2040507724299919433",
+          "views": 90,
+          "likes": 2
+        }
+      ]
+    },
+    {
       "id": "1431544538217127941",
       "name": "jimi ali baba",
       "handle": "jimialibaba",
@@ -24770,58 +24822,6 @@
           "url": "https://x.com/LibertySwapFi/status/2122622472642248939",
           "views": 438,
           "likes": 7
-        }
-      ]
-    },
-    {
-      "id": "1403591998918037504",
-      "name": "traumi ⛏️",
-      "handle": "zyalone_",
-      "followers": 115,
-      "avatar": "https://pbs.twimg.com/profile_images/1960474434419978240/ND1pz4xO_normal.jpg",
-      "views": 1338,
-      "likes": 18,
-      "posts": 16,
-      "mentions": 16,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Wed Jan 07 19:33:04 +0000 2026",
-      "lastPost": "Wed Dec 02 16:03:24 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Two months ago, it was difficult and required more knowledge, but iteration after iteration, trading via @tread_fi is becoming smoother and more profitable. Even on weekends. @nadoHQ https://t.co/Y87Xhk0eLX",
-          "id": "2022752527008092187",
-          "url": "https://x.com/zyalone_/status/2022752527008092187",
-          "views": 371,
-          "likes": 4
-        },
-        {
-          "text": "@tread_fi @Polymarket thank you, Sam. great introduction! I really like the mm bot and it’s fun to use. before that, I found it pretty tedious to manually generate volume without losing too much.",
-          "id": "2045219562535149662",
-          "url": "https://x.com/zyalone_/status/2045219562535149662",
-          "views": 188,
-          "likes": 0
-        },
-        {
-          "text": "@0xasrequired @tread_fi https://t.co/QdGQu5EVtD",
-          "id": "2053973441808679104",
-          "url": "https://x.com/zyalone_/status/2053973441808679104",
-          "views": 133,
-          "likes": 1
-        },
-        {
-          "text": "@tread_fi TGE pls. starving. https://t.co/wBYbTKFOR4",
-          "id": "2083147417625501980",
-          "url": "https://x.com/zyalone_/status/2083147417625501980",
-          "views": 125,
-          "likes": 1
-        },
-        {
-          "text": "@tread_fi @pacifica_fi @extendedapp @nadoHQ @OrderlyNetwork @KodiakFi @paradex @Polymarket @Aster_DEX @bitget @risextrade @ventuals @OG_Branxi @__GOOPY__ @sportytechworld @boldxbt can confirm. mods are always there to offer advice and help - usually very promptly.",
-          "id": "2040507724299919433",
-          "url": "https://x.com/zyalone_/status/2040507724299919433",
-          "views": 90,
-          "likes": 2
         }
       ]
     },
@@ -32942,6 +32942,58 @@
       ]
     },
     {
+      "id": "1919720228038299648",
+      "name": "bouncer",
+      "handle": "el_bouncer",
+      "followers": 580,
+      "avatar": "https://pbs.twimg.com/profile_images/2086136742592077825/2HpGtTtJ_normal.jpg",
+      "views": 904,
+      "likes": 17,
+      "posts": 10,
+      "mentions": 10,
+      "cashtag": 1,
+      "keyword": 0,
+      "firstPost": "Wed Dec 24 18:43:10 +0000 2025",
+      "lastPost": "Wed Dec 16 11:32:05 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@x256xx @carson3068 @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz @ded__cat @ded__cat wont airdop shit, its a day 1 tge on bonding curve, and all value will accrue to the token from this point forth, paid to stakers as yield in $HYPE\n\nJust to clarify",
+          "id": "2009955361269391741",
+          "url": "https://x.com/el_bouncer/status/2009955361269391741",
+          "views": 183,
+          "likes": 3
+        },
+        {
+          "text": "@B33Fbanks @x256xx @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz its not about the products its about the value in farming the airdrops",
+          "id": "2009946266567094284",
+          "url": "https://x.com/el_bouncer/status/2009946266567094284",
+          "views": 175,
+          "likes": 3
+        },
+        {
+          "text": "@hugocrza @HYPEconomist @0xasrequired @tread_fi Just full stack $TREAD and chill init",
+          "id": "2106552805997646209",
+          "url": "https://x.com/el_bouncer/status/2106552805997646209",
+          "views": 133,
+          "likes": 3
+        },
+        {
+          "text": "@B33Fbanks @x256xx @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz HyperEVM will rise",
+          "id": "2010084840742498373",
+          "url": "https://x.com/el_bouncer/status/2010084840742498373",
+          "views": 105,
+          "likes": 2
+        },
+        {
+          "text": "@0xasrequired @tread_fi has to be done",
+          "id": "2100577614423322724",
+          "url": "https://x.com/el_bouncer/status/2100577614423322724",
+          "views": 76,
+          "likes": 2
+        }
+      ]
+    },
+    {
       "id": "1772276866776244225",
       "name": "Mr.Rakun",
       "handle": "MrRakun35",
@@ -34792,58 +34844,6 @@
           "url": "https://x.com/Joeldominic123/status/1956859846805926180",
           "views": 49,
           "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1919720228038299648",
-      "name": "bouncer",
-      "handle": "el_bouncer",
-      "followers": 585,
-      "avatar": "https://pbs.twimg.com/profile_images/2086136742592077825/2HpGtTtJ_normal.jpg",
-      "views": 837,
-      "likes": 17,
-      "posts": 9,
-      "mentions": 9,
-      "cashtag": 1,
-      "keyword": 0,
-      "firstPost": "Wed Dec 24 18:43:10 +0000 2025",
-      "lastPost": "Sun Oct 04 01:11:41 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@x256xx @carson3068 @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz @ded__cat @ded__cat wont airdop shit, its a day 1 tge on bonding curve, and all value will accrue to the token from this point forth, paid to stakers as yield in $HYPE\n\nJust to clarify",
-          "id": "2009955361269391741",
-          "url": "https://x.com/el_bouncer/status/2009955361269391741",
-          "views": 183,
-          "likes": 3
-        },
-        {
-          "text": "@B33Fbanks @x256xx @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz its not about the products its about the value in farming the airdrops",
-          "id": "2009946266567094284",
-          "url": "https://x.com/el_bouncer/status/2009946266567094284",
-          "views": 175,
-          "likes": 3
-        },
-        {
-          "text": "@hugocrza @HYPEconomist @0xasrequired @tread_fi Just full stack $TREAD and chill init",
-          "id": "2106552805997646209",
-          "url": "https://x.com/el_bouncer/status/2106552805997646209",
-          "views": 133,
-          "likes": 3
-        },
-        {
-          "text": "@B33Fbanks @x256xx @HyperliquidX @tradexyz @felixprotocol @unitxyz @Theo_Network @liquidtrading @tread_fi @ventuals @silhouette_ex @BullpenFi @prjx_hl @HypurrFi @ryskfinance @liminalmoney @Dexari @ValantisLabs @sentimentxyz HyperEVM will rise",
-          "id": "2010084840742498373",
-          "url": "https://x.com/el_bouncer/status/2010084840742498373",
-          "views": 105,
-          "likes": 2
-        },
-        {
-          "text": "@0xasrequired @tread_fi has to be done",
-          "id": "2100577614423322724",
-          "url": "https://x.com/el_bouncer/status/2100577614423322724",
-          "views": 76,
-          "likes": 2
         }
       ]
     },
@@ -56218,6 +56218,30 @@
           "url": "https://x.com/k_mingv/status/2101341800476877137",
           "views": 25,
           "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1501997405755088900",
+      "name": "wale.moca 🐳",
+      "handle": "waleswoosh",
+      "followers": 173698,
+      "avatar": "https://pbs.twimg.com/profile_images/1700199367511064576/v-3PNyPw_normal.jpg",
+      "views": 406,
+      "likes": 1,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Wed Dec 16 11:30:26 +0000 2026",
+      "lastPost": "Wed Dec 16 11:30:26 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@AlphaWolfPRMR @tread_fi I really haven't",
+          "id": "2133162835798806810",
+          "url": "https://x.com/waleswoosh/status/2133162835798806810",
+          "views": 406,
+          "likes": 1
         }
       ]
     },
@@ -96767,6 +96791,37 @@
       ]
     },
     {
+      "id": "711026491111280640",
+      "name": "InvincibleCrypto",
+      "handle": "INVCLEcrypto",
+      "followers": 1686,
+      "avatar": "https://pbs.twimg.com/profile_images/2125559237212520449/qZi5psAk_normal.jpg",
+      "views": 168,
+      "likes": 1,
+      "posts": 2,
+      "mentions": 2,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Wed Jan 28 18:39:57 +0000 2026",
+      "lastPost": "Wed Dec 16 07:24:15 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@VictorTopDefiG @tread_fi Imao this is serious fault ! They should look into it\n\nBtw congrats on pnl buddy",
+          "id": "2016582031103439193",
+          "url": "https://x.com/INVCLEcrypto/status/2016582031103439193",
+          "views": 94,
+          "likes": 0
+        },
+        {
+          "text": "@sportytechworld @tread_fi good execution",
+          "id": "2133100880799162604",
+          "url": "https://x.com/INVCLEcrypto/status/2133100880799162604",
+          "views": 74,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "2596043462",
       "name": "mouisaac 🔮🦇🔊🌎☮️",
       "handle": "mouisaac",
@@ -107277,6 +107332,51 @@
           "id": "2128157535559643315",
           "url": "https://x.com/solana_daily/status/2128157535559643315",
           "views": 137,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "2604357875",
+      "name": "Kira",
+      "handle": "Kira_degenn",
+      "followers": 2442,
+      "avatar": "https://pbs.twimg.com/profile_images/2110235724528386048/sSMNrMSz_normal.jpg",
+      "views": 137,
+      "likes": 0,
+      "posts": 4,
+      "mentions": 4,
+      "cashtag": 0,
+      "keyword": 0,
+      "firstPost": "Tue Oct 27 14:26:05 +0000 2026",
+      "lastPost": "Wed Dec 16 09:27:11 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@sportytechworld @tread_fi Do u use your own bot?",
+          "id": "2133125110701920351",
+          "url": "https://x.com/Kira_degenn/status/2133125110701920351",
+          "views": 62,
+          "likes": 0
+        },
+        {
+          "text": "@0xmeto_ @liquidtrading @tread_fi @risextrade İnteresting I should try that",
+          "id": "2115087646292869462",
+          "url": "https://x.com/Kira_degenn/status/2115087646292869462",
+          "views": 29,
+          "likes": 0
+        },
+        {
+          "text": "@sportytechworld @tread_fi Yes mm",
+          "id": "2133131816811078058",
+          "url": "https://x.com/Kira_degenn/status/2133131816811078058",
+          "views": 29,
+          "likes": 0
+        },
+        {
+          "text": "@davidyjeong @tread_fi Keep pushing",
+          "id": "2129800321136538049",
+          "url": "https://x.com/Kira_degenn/status/2129800321136538049",
+          "views": 17,
           "likes": 0
         }
       ]
@@ -129135,30 +129235,6 @@
           "id": "2010745891603517620",
           "url": "https://x.com/FBChaiTrading/status/2010745891603517620",
           "views": 22,
-          "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "711026491111280640",
-      "name": "InvincibleCrypto",
-      "handle": "INVCLEcrypto",
-      "followers": 1712,
-      "avatar": "https://pbs.twimg.com/profile_images/1482712233688059904/yuH06r2J_normal.jpg",
-      "views": 94,
-      "likes": 0,
-      "posts": 1,
-      "mentions": 1,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Wed Jan 28 18:39:57 +0000 2026",
-      "lastPost": "Wed Jan 28 18:39:57 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@VictorTopDefiG @tread_fi Imao this is serious fault ! They should look into it\n\nBtw congrats on pnl buddy",
-          "id": "2016582031103439193",
-          "url": "https://x.com/INVCLEcrypto/status/2016582031103439193",
-          "views": 94,
           "likes": 0
         }
       ]
@@ -173120,37 +173196,6 @@
           "text": "Quick drop — perp DEX refs\n\n@bulktrade - WAGMI2MOON\n@tread_fi - 36ZCWK73\n@OndoPerps - TLY0DW\n@risextrade - https://t.co/9VZsW5BsCT\n@xStocksFi - https://t.co/oNtakBLszp\n@Titan_Exchange -  https://t.co/6GjytXdTPz\n@jumperapp -  https://t.co/rutbgb0KxW\n \nThanks in advance. DYOR",
           "id": "2114788060537684012",
           "url": "https://x.com/wagmi2moon/status/2114788060537684012",
-          "views": 17,
-          "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "2604357875",
-      "name": "Kira",
-      "handle": "Kira_degenn",
-      "followers": 2301,
-      "avatar": "https://pbs.twimg.com/profile_images/2110235724528386048/sSMNrMSz_normal.jpg",
-      "views": 46,
-      "likes": 0,
-      "posts": 2,
-      "mentions": 2,
-      "cashtag": 0,
-      "keyword": 0,
-      "firstPost": "Tue Oct 27 14:26:05 +0000 2026",
-      "lastPost": "Mon Dec 07 04:49:00 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@0xmeto_ @liquidtrading @tread_fi @risextrade İnteresting I should try that",
-          "id": "2115087646292869462",
-          "url": "https://x.com/Kira_degenn/status/2115087646292869462",
-          "views": 29,
-          "likes": 0
-        },
-        {
-          "text": "@davidyjeong @tread_fi Keep pushing",
-          "id": "2129800321136538049",
-          "url": "https://x.com/Kira_degenn/status/2129800321136538049",
           "views": 17,
           "likes": 0
         }
